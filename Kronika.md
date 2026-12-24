@@ -32,7 +32,7 @@ Przywilej wielkiego mistrza dla Tylena w druku z 1921 roku. [5](https://polon
 
 ### Osiem łanów za dużo
 
-Kilkanaście lat później zmierzono pola na nowo. Wyszło osiem łanów więcej, niż zapisano. Komtur Konrad von Wallenrode zostawił je ludziom, „aby tym łatwiej płacili czynsz”. Mieli za nie dawać prawie pięć marek rocznie. Obiecał też, że jeśli następny pomiar znów pokaże więcej, ta ziemia także będzie ich. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Między 1377 a 1382 rokiem zmierzono pola na nowo. Wyszło osiem łanów więcej, niż zapisano. Komtur Konrad von Wallenrode zostawił je ludziom, „aby tym łatwiej płacili czynsz”. Mieli za nie dawać prawie pięć marek rocznie. Obiecał też, że jeśli następny pomiar znów pokaże więcej, ta ziemia także będzie ich. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## 1454–1772 · Katolik, ewangelik i dziurawy dach
 
@@ -176,19 +176,19 @@ Na kurs chodził młody rolnik, którego żona skończyła cztery klasy. On wsty
 
 W 1969 roku Roman Skwiercz był sołtysem od piętnastu lat. Miał 15 hektarów, pięcioro dzieci i jedenaście społecznych funkcji. „Sąsiedzi nalegają i jak jeden głosują na mnie”, tłumaczył. Żona wypominała mu te jedenaście funkcji. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
-Namówił wieś, żeby zbudowała świetlicę. Urzędnicy uważali, że czterdziestu zagrodom wystarczy szkoła z czterema klasami. Rozwory chciały ośmiu. Mieszkańcy zwieźli 35 tysięcy cegieł z rozbiórki i wykopali fundamenty. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) W 1972 roku zaplanowano jeszcze nowy sklep. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71941)
+Namówił wieś, żeby zbudowała świetlicę. Urzędnicy uważali, że czterdziestu zagrodom wystarczy szkoła z czterema klasami. Rozwory chciały ośmiu. Na nową szkołę mieszkańcy zwieźli 35 tysięcy cegieł z rozbiórki i wykopali fundamenty. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) W 1972 roku zaplanowano jeszcze nowy sklep. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71941)
 
-### Trzydzieści lat później
+### Ziemniaki i ostatni gospodarze
 
 W 1984 roku Roman Skwiercz zebrał z hektara ponad 300 kwintali ziemniaków, dwa razy więcej niż przeciętnie w województwie. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3391) W 2001 roku największe gospodarstwo we wsi, około 200 hektarów, też należało do Romana Skwiercza. Syn sołtysa nosił to samo imię, więc nie wiemy, o którym pisała gazeta. Oprócz niego zostało trzech gospodarzy. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) Szkołę zamknięto w 1998 roku. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Pięć lat później planowano w niej mieszkania. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542)
 
 ### Wesele na sto osób
 
-Najbardziej dumni byli wtedy ze świetlicy. „Można w niej urządzić wesele na 100–120 osób”, mówił sołtys Tadeusz Żebryk. Jeden z mieszkańców powiedział co innego: „Życie na wsi wymiera”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+W 2001 roku mieszkańcy byli najbardziej dumni ze świetlicy. „Można w niej urządzić wesele na 100–120 osób”, mówił sołtys Tadeusz Żebryk. Jeden z mieszkańców powiedział co innego: „Życie na wsi wymiera”. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
 ### Dziewięć głosów
 
-W czerwcu 2004 roku Polacy pierwszy raz wybierali posłów do Parlamentu Europejskiego. W Rozworach głosować mogło 498 osób. Do południa przyszło dziewięć. W komisji siedziało ich jedenaście. Za ten dzień każdy dostał 140 złotych. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
+W czerwcu 2004 roku Polacy pierwszy raz wybierali posłów do Parlamentu Europejskiego. W Rozworach głosować mogło 498 osób, najpewniej także z sąsiednich wsi. Do południa przyszło dziewięć. W komisji siedziało ich jedenaście. Za ten dzień każdy dostał 140 złotych. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
 ### Dwa psy
 
