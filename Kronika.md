@@ -1,0 +1,534 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · „Wszystko pod niebem marnieje”
+
+Rozwory leżą na południu gminy Debrzno, na skrzyżowaniu dróg, nad rzeką Debrzynką. Do 1945 roku nazywały się Rosenfelde. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Sołtys Mateusz
+
+Najstarszy dokument wsi zaczyna się jak kazanie. „Pokolenie przychodzi i pokolenie odchodzi, a wszystko pod niebem z obrotem planet marnieje”. Dlatego, tłumaczy pisarz, trzeba rzeczy ważne spisać i przyłożyć pieczęć. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Jan z [Barkowa](https://adamzorib.github.io/barkowo/) dał sołtysowi Mateuszowi 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Wieś dostała też jezioro Glouen. Nie dla ryb. „Na trawę dla koni”. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![„Pokolenie przychodzi i pokolenie odchodzi”](assets/przywilej1346.webp)
+
+Początek przywileju po łacinie. Wydawca postawił przy dacie znak zapytania. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+W odpisie stoi rok 1336. To pomyłka. Dokument wspomina wielkiego mistrza, który rządził dopiero od końca 1345 roku. Wydawca uznał, że wieś dostała przywilej najwcześniej w 1346 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Tylen i listy
+
+8 grudnia 1365 roku wielki mistrz Winrich von Kniprode dał człowiekowi o imieniu Tylen cztery łany w Rozworach. Tylen miał mieć konia i być gotowy. Przeprowadzał ludzi przez puszczę w stronę Marchii, dzisiejszej Brandenburgii. Jeździł w poselstwie. Woził listy. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Czynsz płacił mały, „bo rola jest tam licha”. Korzec owsa z łanu, funt wosku i jeden fenig. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![Cztery łany za służbę](assets/tylen1365.webp)
+
+Przywilej wielkiego mistrza dla Tylena w druku z 1921 roku. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Osiem łanów za dużo
+
+Kilkanaście lat później zmierzono pola na nowo. Wyszło osiem łanów więcej, niż zapisano. Komtur Konrad von Wallenrode mógł je zabrać. Zostawił je ludziom, „aby tym łatwiej płacili czynsz”. Obiecał też, że następny pomiar nic już nie zmieni. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+## 1454–1772 · Katolik, ewangelik i dziurawy dach
+
+### Karczma, która nie szynkowała
+
+W 1570 roku Rozwory miały kościół, młyn i trzy karczmy. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up) Dwa lata później podatek zapłaciła tylko jedna. Sołtys przysiągł, że w pozostałych nigdy nie sprzedawano piwa. [10](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573) Urzędnik zapisał to i nie skomentował.
+
+### Do Królewca po papier
+
+W 1588 roku Hans i Matthias Golnikowie poprosili o odpis starego przywileju. Znaleziono go w Królewcu, w dawnych księgach krzyżackiej kancelarii. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+To nazwisko wraca w papierach wsi przez prawie osiemdziesiąt lat. Dawid Golnik dostał w 1618 roku młyn po swoim ojcu, też Dawidzie. Płacił 10 [florenów](https://adamzorib.github.io/czarne/slownik.html#floren) i tuczył wieprza dla zamku. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1664 roku młynarzem był Peter Golnik. Papiery mówiły o 10 florenach, ale zamek „z dawnego zwyczaju” brał 14. „Wieprza przytym karmi”, dopisał urzędnik. [14](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Dwaj opiekunowie
+
+W 1652 albo 1653 roku przyjechał ksiądz wizytator. Zobaczył kościół świętej Elżbiety pod słomą. Dach przeciekał. Pieniędzy kościoła pilnowali dwaj ludzie. Obaj nazywali się Hertmanus Golnik. Jeden był katolikiem, drugi ewangelikiem. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+### Kiełbasa i chleb
+
+Na kolędę każdy gospodarz dawał księdzu kiełbasę i bochenek chleba. Na Wielkanoc grosz. Pod koniec XVII wieku co trzecią niedzielę było samo kazanie, po niemiecku, dla ewangelików. [3](http://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/752) Kościół stał jeszcze w 1766 roku. W 1858 roku już go nie było. [16](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) [22](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386)
+
+### Pięciu z dwudziestu
+
+Po wojnie ze Szwedami zostało tu pięciu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) i sześciu półgburków. Wcześniej gburów było dwudziestu. „Kowal bywał, teraz kuźnia pusto stoi”. Trzej biedniejsi mieszkańcy musieli chodzić z zamkowymi listami, tym razem pieszo. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Kuźnia pusto stoi”](assets/wies1664.webp)
+
+Wieś w spisie dóbr królewskich po wojnie ze Szwedami. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Nie ma domu ani stodoły
+
+27 kwietnia 1713 roku Martin Bättin podpisał umowę na pusty dwór po Pawle Bättinie. Długa wojna zniszczyła wszystko. Nie było domu ani stodoły. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+Miał trzy lata. Za własne pieniądze stawiał dom, stajnię i stodołę. Kupował konie i bydło. Co roku musiał raz pojechać wozem do Gdańska. Potem miał pracować dla zamku jak inni. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Kim był dla Pawła, dokument nie mówi.
+
+![Trzy lata na dom, stajnię i stodołę](assets/kontrakt1713.webp)
+
+Umowa z Martinem Bättinem w druku z 1935 roku. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+## 1772–1871 · Żelazny krzyż i gęś
+
+![Rosenfelde i młyn nad Dobrinką](assets/mapa1800.webp)
+
+Młyn jest podpisany osobno, na zachód od wsi Kappe. [49](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Dwa katolickie domy
+
+W 1773 roku w Rozworach były tylko dwa domy katolickie. „Cała reszta luterańska”, zapisał urzędnik. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Od 1824 roku ewangelicy należeli do kościoła w Ostrzy. Za konfirmację płacili dwa i pół grosza i gęś. [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212) Cały cennik jest w [kronice Prusinowa](https://adamzorib.github.io/prusinowo/).
+
+### Kto widział Bredinga?
+
+8 maja 1835 roku pułk w Gdańsku ogłosił, że szuka podoficera Martina Bredinga. Osiemnaście lat wcześniej zwolnił go do domu, do Rozworów. Teraz przyszła jego kolej na Żelazny Krzyż. Order można było odziedziczyć po zmarłym koledze. [19](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=396)
+
+Nikt nie wiedział, gdzie Breding mieszka. Dostał trzy miesiące, żeby się zgłosić z papierami. Potem krzyż miał trafić do następnego w kolejce. [19](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=396) Czy się zgłosił, nie wiemy.
+
+![Pułk szuka Martina Bredinga](assets/breding1835.webp)
+
+Ogłoszenie z Gdańska w dzienniku urzędowym. [19](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=396)
+
+### Licytacje
+
+W maju 1824 roku sąd sprzedawał sołectwo Johanna Gottlieba Müllera, który zbankrutował. [18](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=326) W 1848 roku pod młotek poszło gospodarstwo Christiana Gohra i jego żony. [21](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=283)
+
+Mimo to wieś rosła. W 1847 roku miała 255 mieszkańców, a w 1868 roku 424. [20](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=585) [23](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up)
+
+## 1871–1918 · Lekarz przyjechał za późno
+
+### Krople nauczyciela
+
+W lipcu 1873 roku nauczyciel Bongscho z Rozworów napisał list do sprzedawcy kropli. Pochwalił się, kogo nimi leczył. Stolarzowa z [Uniechowa](https://adamzorib.github.io/uniechow/) miała ataki padaczki. Gospodarz Flotau zaczął się dusić. Wystraszona rodzina posłała wóz po lekarza. „Kiedy przyjechał, atak dawno minął i nie miał już czego zapisywać”. [25](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
+
+List znamy z broszury reklamowej tych kropli. Nie jest dowodem, że działały. Pokazuje za to, że na wsi leczył ten, kto umiał czytać. [25](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
+
+![List nauczyciela](assets/bongscho1873.webp)
+
+Strona z broszury, którą wydał sprzedawca kropli. [25](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
+
+### Spadek sprzed siedemdziesięciu lat
+
+W 1881 roku sąd szukał dzieci albo wnuków Rosy, Michaela i Carla Wilhelma Ladwigów. Na gospodarstwie numer 1 od 1810 roku był zapisany ich spadek, 1020 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [26](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=320)
+
+### Bóbr
+
+Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy młynie. [29](https://www.digitale-sammlungen.de/de/view/bsb12059098?page=379) W 1908 roku przelano stary dzwon z miejscowej kaplicy. Ważył około stu kilogramów i wydawał dźwięk F. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+### Dwa telefony
+
+W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) Na dawnych pocztówkach widać ceglaną szkołę, gospodę „Pod Koroną”, dwór nad stawem i kościół ewangelicki. [47](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Kiedy ten kościół zbudowano i kiedy zniknął, nie ustaliliśmy. W 2001 roku kościoła we wsi nie było. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+## 1918–1945 · Nad Debrzynką
+
+### Osiemdziesięcioro dzieci
+
+W 1925 roku wieś miała 515 mieszkańców, najwięcej w swojej historii. [32](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Dwa lata później do szkoły chodziło 80 dzieci. Uczyło je dwóch nauczycieli. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+### Pomnik
+
+We wsi zachował się pomnik mieszkańców, którzy zginęli w pierwszej wojnie światowej. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+### Szesnastoletni Roman
+
+W 1941 roku do pracy w niemieckim majątku w tej okolicy wywieziono szesnastoletniego Romana Skwiercza. Nikt go nie pytał o zgodę. Po wojnie został i wziął gospodarstwo. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) Jeszcze o nim opowiemy.
+
+### Luty 1945
+
+W lutym 1945 roku rzeka była linią obrony. Od [Lędyczka](https://adamzorib.github.io/ledyczek/) aż po Rozwory pilnowali jej łotewscy żołnierze w niemieckiej służbie. [48](https://archive.org/details/s.-s.-charlemagne) 24 lutego wieś zajęły wojska radzieckie. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Jak wyglądał ten dzień, nie wiemy.
+
+## Od 1945 · „Pan mi otworzył okno na świat”
+
+### Zza Bugu
+
+We wrześniu 1947 roku w Rozworach mieszkało 46 rodzin polskich i 8 ukraińskich. [36](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Wielu osadników przyjechało zza Bugu. [37](https://doi.org/10.18778/1506-6541.13.14)
+
+### Światło
+
+Jesienią 1951 roku otwarto szkołę, a wieczorami uczyli się w niej dorośli. Około 35 osób, najmłodsza miała 14 lat, najstarsza 60. Siedzieli przy lampach naftowych. Instalacja była gotowa od dwóch lat. „Brakło tylko transformatora”. [37](https://doi.org/10.18778/1506-6541.13.14)
+
+Nauczyciel napisał o tym do gazety. Po miesiącu przyjechała komisja. „W połowie grudnia 1951 roku zainstalowano transformator i zabłysło we wsi światło elektryczne”. [37](https://doi.org/10.18778/1506-6541.13.14)
+
+Na kurs chodził młody rolnik, którego żona skończyła cztery klasy. On wstydził się swojego podpisu. „To pan mi otworzył okno na świat”, powiedział potem nauczycielowi. Na egzaminie pisali podanie o niższy podatek i liczyli, ile dostaną za trzy tuczniki. [37](https://doi.org/10.18778/1506-6541.13.14)
+
+### Jedenaście funkcji
+
+W 1969 roku Roman Skwiercz był sołtysem od piętnastu lat. Miał 15 hektarów, pięcioro dzieci i jedenaście społecznych funkcji. „Sąsiedzi nalegają i jak jeden głosują na mnie”, tłumaczył. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
+
+Namówił wieś, żeby zbudowała świetlicę. Urzędnicy uważali, że czterdziestu zagrodom wystarczy szkoła z czterema klasami. Rozwory chciały ośmiu. Mieszkańcy zwieźli 35 tysięcy cegieł z rozbiórki i wykopali fundamenty. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
+
+### Trzydzieści lat później
+
+W 1985 roku Skwiercz zbierał z hektara ponad 300 kwintali ziemniaków. [40](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3391) W 2001 roku miał największe gospodarstwo we wsi, około 200 hektarów. Oprócz niego zostało trzech gospodarzy. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Szkołę zamknięto w 1998 roku. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+### Wesele na sto osób
+
+Najbardziej dumni byli wtedy ze świetlicy. „Można w niej urządzić wesele na 100–120 osób”, mówił sołtys Tadeusz Żebryk. Jeden z mieszkańców powiedział co innego: „Życie na wsi wymiera”. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+### Wóz
+
+W 2009 roku do starszego mieszkańca Rozworów przyjechali chłopcy z ośrodka wychowawczego w Debrznie. Wyremontowali mu dom. Rok później wrócili zrobić porządki i zobaczyli zepsuty wóz. Gospodarz miał konia, ale bez wozu nie mógł pracować. [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82453) [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+Wychowawczyni zapytała jednego z chłopców, czy da radę. „Pani, nie takie rzeczy robiłem”, usłyszała. I naprawili. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+### Dziś
+
+Po młynie nad rzeką została ruina. [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) Na starym cmentarzu rosną drzewa, a pod nimi bluszcz i barwinek. Tak opisano go w 1992 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Do kościoła jeździ się do Prusinowa. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Droga dalej prowadzi przez skrzyżowanie w środku wsi, tak jak na mapie z 1935 roku. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**ok. 1346** — Przywilej sołtysa Mateusza. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**8 XII 1365** — Tylen dostaje cztery łany za wożenie listów. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**25 I 1366** — Komtur odnawia przywilej wsi. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1377–1382** — Nowy pomiar i osiem łanów nadwyżki. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1572** — Sołtys przysięga, że dwie karczmy nie szynkowały. [10](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
+
+**6 V 1588** — Golnikowie dostają odpis przywileju. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**24 IV 1618** — Dawid Golnik przejmuje młyn po ojcu. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1652–1653** — Wizytator ogląda dziurawy dach kościoła. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+**1664** — Z dwudziestu gburów zostało pięciu. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+**27 IV 1713** — Martin Bättin bierze pusty dwór. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1773** — Dwa domy katolickie, reszta luterańska. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+**23 V 1824** — Licytacja sołectwa Müllera. [18](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=326)
+
+**8 V 1835** — Pułk szuka Martina Bredinga. [19](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=396)
+
+**23 VII 1873** — List nauczyciela Bongscho. [25](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
+
+**1881** — Sąd szuka spadkobierców Ladwigów. [26](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=320)
+
+**1908** — Przelano dzwon z kaplicy. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+**1925** — 515 mieszkańców, najwięcej w spisach. [32](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+**24 II 1945** — Wieś zajmują wojska radzieckie. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+**14 IX 1947** — 46 rodzin polskich i 8 ukraińskich. [36](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
+**XII 1951** — W Rozworach zapala się światło. [37](https://doi.org/10.18778/1506-6541.13.14)
+
+**22 VII 1969** — Planowane otwarcie nowego pawilonu szkoły. [38](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
+
+**I 1985** — Nowa droga do ośrodka zdrowia w Cierzniach. [39](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3339)
+
+**12 I 2001** — Reporter w Rozworach. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+**III 2009** — Pod wsią uratowano psa z sideł. Myśliwi zebrali 15 pułapek. [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347)
+
+**VII 2010** — Chłopcy z Debrzna naprawiają wóz. [45](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Rozworach?
+
+*Cała gmina wiejska z wybudowaniami, w 2001 roku sama wieś*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1818 | 211 | 31 dymów. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) |
+| 1847 | 255 | 33 domy. W młynie osobno 7 osób. [20](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=585) |
+| 1868 | 424 | 45 domów. 345 ewangelików, 83 katolików. [23](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1871 | 472 | 244 mężczyzn, 228 kobiet. [24](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
+| 1885 | 445 | 381 ewangelików, 64 katolików. [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 490 | 389 ewangelików, 96 katolików, 5 Żydów. [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) |
+| 1905 | 459 | 398 ewangelików, 61 katolików. [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
+| 1910 | 458 | 456 osób mówiło po niemiecku. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
+| 1925 | 515 | 454 ewangelików, 61 katolików. [32](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) |
+| 1947 | 54 rodziny | 46 polskich i 8 ukraińskich. [36](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
+| 2001 | 38 rodzin | We wsi. Osobno 38 rodzin w Różankowie i 8 w Pędziszewie. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) |
+
+### Imiona i nazwiska
+
+**Mateusz** — sołtys, około 1346 roku
+
+**Tylen** — woził listy przez puszczę, 1365 rok
+
+**Golnikowie** — młynarze i gospodarze, 1588–1664
+
+**Hertmanus Golnik i Hertmanus Golnik** — opiekunowie kościoła, 1653 rok
+
+**Martin Bättin** — odbudował pusty dwór, 1713 rok
+
+**Martin Breding** — podoficer szukany w 1835 roku
+
+**Bongscho** — nauczyciel w 1873 roku
+
+**Katritzki i Lambrecht** — właściciele majątków w 1914 roku
+
+**Roman Skwiercz** — rolnik, sołtys w 1969 roku
+
+**Tadeusz Żebryk** — sołtys w 2001 roku
+
+### Gdzie szukać śladów rodziny?
+
+W niemieckich wykazach szukaj zestawu *Rosenfelde, Kreis Schlochau*. Wsi o nazwie Rosenfelde było bardzo dużo, więc nazwa powiatu jest konieczna. Dawniej pisano też Rosenwalde i Roszenveldt. [3](http://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/752) [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up)
+
+Urząd stanu cywilnego był w Cierzniach, po niemiecku Peterswalde. Katolicy należeli do parafii w Uniechowie (Heinrichswalde). Ewangelicy najpierw do Ostrzy (Wusters) i Lędyczka (Landeck), a w 1910 roku do Prusinowa (Prützenwalde). [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [51](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia szkoły, świetlicy i młyna. Zeszyty albo świadectwa z kursu dla dorosłych z 1951 roku. Wspomnienia rodzin zza Bugu. I wyjaśnienie, skąd wzięła się nazwa Rozwory.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek z Rozworami. Możesz przełączać polskie i niemieckie podpisy.
+
+### Rozwory (Rosenfelde)
+
+Wieś na skrzyżowaniu dróg. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Młyn (Rosenfelder Mühle)
+
+Młyn Golników. Po wojnie wysadzony, została ruina. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [42](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+
+### Rozlewisko (Dobrinka)
+
+Rzeka robi się tu szeroka jak jezioro. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) Może to jezioro Glouen z przywileju. Nazwa na mapie jest nieczytelna.
+
+### Prusinowo (Prützenwalde)
+
+Tu mieszkańcy jeżdżą do kościoła. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Ma [własną kronikę](https://adamzorib.github.io/prusinowo/).
+
+### Cierznie (Peterswalde)
+
+Urząd stanu cywilnego, dawniej młyn, w którym trzeba było mleć. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Mają [własną kronikę](https://adamzorib.github.io/cierznie/).
+
+### Uniechów (Heinrichswalde)
+
+Tu mieszkali ludzie, których nauczyciel Bongscho leczył kroplami. [25](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) Ma [własną kronikę](https://adamzorib.github.io/uniechow/).
+
+### Majątek Ludwigshof (Ludwigshof)
+
+Należał do gminy Rosenfelde. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
+
+### Majątek Tannenhof (Tannenhof)
+
+Dwór na wschód od wsi. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Do Lędyczka (nach Landeck)
+
+W lutym 1945 roku linia obrony biegła stamtąd wzdłuż rzeki do Rozworów. [48](https://archive.org/details/s.-s.-charlemagne) Miasteczko ma [własną kronikę](https://adamzorib.github.io/ledyczek/).
+
+**Kroniki okolicy** [Cierznie](https://adamzorib.github.io/cierznie/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Spacer po Rozworach z mapy
+
+Mapa z 1935 roku. Wchodzimy od strony Cierzni, przechodzimy przez wieś i schodzimy do młyna nad rzeką.
+
+### Droga z Cierzni (Weg von Peterswalde)
+
+Tą drogą wożono kiedyś zboże do młyna w Cierzniach. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Cmentarz (Friedhof)
+
+Dziś rosną tu brzozy, klony i lipy. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+### Skrzyżowanie (Kreuzung)
+
+Środek wsi. Rozchodzi się stąd pięć dróg. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Północny koniec (Nordende)
+
+Zagrody przy drodze do Uniechowa. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Zagrody przy szosie (Gehöfte)
+
+Szosa prowadzi dalej do Debrzna. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Duże zagrody (Große Höfe)
+
+Rząd czworobocznych gospodarstw nad doliną. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Młyn (Rosenfelder Mühle)
+
+Tu znaleziono kości bobra. [29](https://www.digitale-sammlungen.de/de/view/bsb12059098?page=379) Młyn miał też swój staw. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Rozlana rzeka (Dobrinka)
+
+Na mapie woda i trzciny ciągną się daleko na wschód. [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+## Rosenfelde im Kreis Schlochau
+
+Rozwory, bis 1945 Rosenfelde, erhielt seine Handfeste frühestens 1346, auch wenn die Abschrift 1336 nennt. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1365 gab Hochmeister Winrich von Kniprode einem Mann namens Tylen vier Hufen. Dafür musste er Briefe über die Heide führen. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+1713 übernahm Martin Bättin einen wüsten Hof ohne Haus und Scheune. [15](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Die Müllerfamilie Golnik ist von 1588 bis 1664 belegt. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [14](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) Am 24. Februar 1945 besetzten sowjetische Truppen das Dorf. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
+
+Einwohner: 424 im Jahr 1868, 445 im Jahr 1885, 490 im Jahr 1895, 458 im Jahr 1910, 515 im Jahr 1925. [23](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) [27](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [28](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [32](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+Zur Familienforschung: Standesamt Peterswalde, katholisch Heinrichswalde, evangelisch Wusters, Landeck und zuletzt Prützenwalde. [31](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [30](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [17](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [Ł. Sikorra, Atlas ewangelickiego Pomorza, hasło „Rozwory – cmentarz ewangelicki”](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) · PL  
+   Współrzędne cmentarza 53,55024 N, 17,09185 E; wizytacja z 1652–1653, kataster z 1773 r., spis z 1925 r., karta cmentarza z 1992 r. — Opracowanie wtórne · odczyt XII 2026
+
+2. [Szczeciński Dziennik Wojewódzki nr 13 z 5 VIII 1948](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) · PL  
+   S. 16, gmina Cierznie: gromada Prusinowo (Prusinowo Człuchowskie – Prützenwalde, Jelonek – Hammerberg, Ostrze – Wusters) i gromada Rozwory (Rosenfelde). — Tekst rozpoznany maszynowo · XII 2026
+
+3. [Słownik geograficzny Królestwa Polskiego, t. IX, 1888, s. 752, hasło „Rosenfelde”](http://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/752) · PL  
+   Dawniej Rosenwalde; liczby z 1885 r., kościół św. Elżbiety, dochody plebana, przywileje krzyżackie. — Odczyt ze skanu · XII 2026
+
+4. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 18](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 30–31: przywilej komtura Jana z Barkenfelde dla sołtysa Mateusza w Rosenfeld na 74 łany. Data w odpisie: 6 VII 1336; wydawca uważa ją za niemożliwą i przyjmuje najwcześniej 1346 r. — Odczyt ze skanu · XII 2026
+
+5. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 84](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 97: wielki mistrz Winrich von Kniprode daje Tylemu cztery łany w Rosenfelde za służbę konną, Człuchów, 8 XII 1365. — Odczyt ze skanu · XII 2026
+
+6. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 86](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · ŁAC  
+   S. 100–101: komtur Henryk de Thaba odnawia przywilej Rosenfelde, 25 I 1366. — Tekst rozpoznany maszynowo · XII 2026
+
+7. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 140](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 148–149: pomiar pól Rosenfelde i osiem łanów nadwyżki, za komtura Konrada von Walrode, bez roku. — Odczyt ze skanu · XII 2026
+
+8. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 170](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 178–179: przywilej młyna w Cierzniach (1413–1415): mają w nim mleć „Petirschwalt, Rosinfelt unde Prusinwalt”. — Sprawdzono ze źródłem · XII 2026
+
+9. [Źródła dziejowe XXIII, Prusy Królewskie, pobór z 1570 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up) · ŁAC  
+   S. 222, „Roszenveldt”: kościół, 80 łanów, z tego 32 puste, trzy karczmy, młyn, dwaj zagrodnicy. — Odczyt ze skanu · XII 2026
+
+10. [Źródła dziejowe XXIII, Prusy Królewskie, czopowe z 1572 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573) · ŁAC  
+   S. 242–243, „Rosenfelt villa parochialis”: płaci jedna karczma, sołtys przysięga, że druga nie szynkowała. — Tekst rozpoznany maszynowo · XII 2026
+
+11. [P. Panske, Documenta Capitaneatus Slochoviensis, 1935, nr 26](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   S. 35–36: Hans i Matthias Golnickowie dostają w Królewcu odpis przywileju Rosenfelde, 6 V 1588. — Odczyt ze skanu · XII 2026
+
+12. [P. Panske, Documenta Capitaneatus Slochoviensis, 1935, nr 51 i 52](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · ŁAC  
+   S. 66–68: przywilej dla młynarza w Rosenfelde, 24 IV 1618, i potwierdzenie królewskie z 10 V 1618. Oglądana s. 66, reszta z tekstu maszynowego. — Odczyt ze skanu · XII 2026
+
+13. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 162: „Wieś Rosenfeldt”. — Odczyt ze skanu · XII 2026
+
+14. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 174: młyn rozenfeldzki, młynarz Peter Golnik. — Odczyt ze skanu · XII 2026
+
+15. [P. Panske, Documenta Capitaneatus Slochoviensis, 1935, nr 161](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   S. 182–183: kontrakt Martina Bättina na pusty dwór w Rosenfelde, 27 IV 1713. — Odczyt ze skanu · XII 2026
+
+16. [J. Fankidejski, Utracone kościoły i kaplice, 1880, s. 332–333, za atlasem poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) · PL  
+   Kościół św. Elżbiety w Rosenfelde: stał jeszcze w 1766 r. — Opracowanie wtórne · odczyt XII 2026
+
+17. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1824, s. 138–139](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212) · DE  
+   Dekret włączający ewangelików z Peterswalde, Prützenwalde i Rosenfelde do kościoła w Adlig Wusters; taksa opłat. — Odczyt ze skanu · XII 2026
+
+18. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1824](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=326) · DE  
+   Wolne sołectwo Johanna Gottlieba Müllera w Rosenfelde na licytacji po upadłości, 23 V 1824. — Tekst rozpoznany maszynowo · XII 2026
+
+19. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1835](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=396) · DE  
+   Regiment szuka podoficera Martina Bredinga z Rosenfelde: czeka na niego Żelazny Krzyż II klasy. — Odczyt ze skanu · XII 2026
+
+20. [Leksykon miejscowości państwa pruskiego, 1847](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=585) · DE  
+   Rosenfelde: 33 domy, 255 mieszkańców, młyn: 2 domy, 7 osób. — Tekst rozpoznany maszynowo · XII 2026
+
+21. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1847/1848](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=283) · DE  
+   Gospodarstwo Christiana Gohra i żony, Rosenfelde nr 16, na licytacji 4 V 1848. — Tekst rozpoznany maszynowo · XII 2026
+
+22. [M. Toeppen, Historisch-comparative Geographie von Preussen, 1858](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386) · DE  
+   S. 366: filie w Rosenfelde i Prützenwalde już nie istnieją. — Tekst rozpoznany maszynowo · XII 2026
+
+23. [E. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) · DE  
+   S. 142–143: Prützenwalde (nr 255), Rosenfelde (nr 266) i młyn Rosenfelde (nr 267). Oglądane obie strony. — Odczyt ze skanu · XII 2026
+
+24. [Die Gemeinden und Gutsbezirke des Preussischen Staates, spis z 1 XII 1871](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
+   S. 486: Prützenwalde nr 74, Rosenfelde nr 76. — Odczyt ze skanu · XII 2026
+
+25. [Broszura reklamowa leków „Pain Expeller”, listy klientów, ok. 1873](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) · DE  
+   S. 253: list nauczyciela Bongscho z Rosenfelde z 23 VII 1873. — Odczyt ze skanu · XII 2026
+
+26. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1881](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=320) · DE  
+   Spadek trojga Ladwigów z 1810 r. zapisany na gospodarstwie Rosenfelde nr 1. — Tekst rozpoznany maszynowo · XII 2026
+
+27. [Gemeindelexikon für die Provinz Westpreussen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+   S. 160–161: Prützenwalde nr 67, Rosenfelde nr 69. — Odczyt ze skanu · XII 2026
+
+28. [Gemeindelexikon für die Provinz Westpreussen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=174) · DE  
+   S. 158–159: Prützenwalde nr 67, Rosenfelde nr 69. — Odczyt ze skanu · XII 2026
+
+29. [Czasopismo przyrodnicze, 1900](https://www.digitale-sammlungen.de/de/view/bsb12059098?page=379) · DE  
+   Kości bobra z Dobrinki przy młynie Rosenfelde. — Tekst rozpoznany maszynowo · XII 2026
+
+30. [Gemeindelexikon für das Königreich Preußen, zeszyt II, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) · DE  
+   S. 114–115: Prützenwalde nr 70, Rosenfelde nr 72. — Odczyt ze skanu · XII 2026
+
+31. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) · DE  
+   S. 54–55: Prützenwalde nr 70, Rosenfelde nr 72; parafie i urzędy. — Odczyt ze skanu · XII 2026
+
+32. [Gemeindelexikon für den Freistaat Preußen, t. V, spis z 16 VI 1925, s. 19, za atlasem poewangelicku.pl](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) · DE  
+   Prützenwalde (poz. 57) i Rosenfelde (poz. 61). — Opracowanie wtórne · odczyt XII 2026
+
+33. [Spis szkół powszechnych w Prusach, 1927, Regierungsbezirk Schneidemühl](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) · DE  
+   S. 76: Prützenwalde nr 318, Rosenfelde nr 344 (Kreis Schlochau). — Odczyt ze skanu · XII 2026
+
+34. [Strona byłych mieszkańców powiatu Schlochau (za książką M. Vollacka, 1976)](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) · DE  
+   Opisy obu gmin i liczba mieszkańców przed wojną. — Opracowanie wtórne · odczyt XII 2026
+
+35. [Głos Koszaliński, 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Wykaz miejscowości: Prusinowo i Rozwory zajęte 24 II 1945 przez 19. armię. — Tekst rozpoznany maszynowo · XII 2026
+
+36. [R. Drozd, praca o ludności ukraińskiej na Pomorzu Zachodnim](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236, tab. 1: rodziny polskie i ukraińskie w powiecie człuchowskim 14 IX 1947. — Odczyt ze skanu · XII 2026
+
+37. [J. Pożoga, Kursy dla analfabetów, „Zeszyty Wiejskie” 13, 2008](https://doi.org/10.18778/1506-6541.13.14) · PL  
+   S. 242–247: szkoła i kurs w Rozworach 1951/52, transformator, światło w grudniu 1951 r. — Sprawdzono ze źródłem · XII 2026
+
+38. [Głos Koszaliński, 7 IV 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) · PL  
+   „Gospodarujemy”: sołtys Rozwór Roman Skwiercz, świetlica i pawilon szkolny. — Tekst rozpoznany maszynowo · XII 2026
+
+39. [Głos Pomorza, I 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3339) · PL  
+   Nowa droga z Rozwór do ośrodka zdrowia w Cierzniach, przystanki. — Tekst rozpoznany maszynowo · XII 2026
+
+40. [Głos Pomorza, 6 V 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3391) · PL  
+   Ponad 300 kwintali ziemniaków z hektara u Romana Skwiercza. — Tekst rozpoznany maszynowo · XII 2026
+
+41. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 12 I 2001, „Raj dla agroturystów”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) · PL  
+   Reportaż o sołectwie Rozwory. — Tekst rozpoznany maszynowo · XII 2026
+
+42. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) · PL  
+   Ruina wysadzonego młyna koło Rozwór. — Tekst rozpoznany maszynowo · XII 2026
+
+43. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 27 III 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347) · PL  
+   Pies uratowany z wnyków pod Rozworami. — Tekst rozpoznany maszynowo · XII 2026
+
+44. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 VIII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82453) · PL  
+   Wychowankowie ośrodka z Debrzna remontują dom starszego mieszkańca Rozwór. — Tekst rozpoznany maszynowo · XII 2026
+
+45. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 VII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635) · PL  
+   Ci sami chłopcy naprawiają mu wóz. — Tekst rozpoznany maszynowo · XII 2026
+
+46. [Spis abonentów telefonicznych Prus Wschodnich i Zachodnich, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) · DE  
+   S. 184, centrala Peterswalde: H. Bahr i O. Weise z Prützenwalde, Katritzki i Lambrecht z Rosenfelde. — Odczyt ze skanu · XII 2026
+
+47. [Dwie pocztówki „Gruß aus Rosenfelde”, bez daty (Wolne Forum Gdańsk)](http://wolneforumgdansk.pl/viewtopic.php?t=2565) · DE  
+   Gospoda „Zur Krone” H. Voßa, szkoła, ulica; dwór, kościół ewangelicki i gospoda Witta. Reprodukcje z aukcji. — Odczyt ze skanu · XII 2026
+
+48. [S.S. Charlemagne: The 33rd Waffen-Grenadier Division of the S.S. (po angielsku)](https://archive.org/details/s.-s.-charlemagne) · DE  
+   S. 30: linia obrony wzdłuż Dobrinki aż po Rosenfelde, luty 1945. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Mapa 1:150 000 z pomiarów 1796–1802. Serwis Mapster. — Odczyt ze skanu · XII 2026
+
+50. [Topographische Karte 1:25 000, arkusz 2468 Peterswalde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) · MAPA  
+   Obie wsie, cmentarze, wybudowania. Serwis Mapster. — Odczyt ze skanu · XII 2026
+
+51. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1346–1713 znamy z wydań drukowanych, nie z oryginałów. Imię Tylen jeden ze słowników czyta jako Eylen. Nie wiemy, czy wszyscy Golnikowie byli jedną rodziną. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
