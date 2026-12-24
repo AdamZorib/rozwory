@@ -286,6 +286,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 459 | 398 ewangelików, 61 katolików. [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) |
 | 1910 | 458 | 456 osób mówiło po niemiecku. [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) |
 | 1925 | 515 | 454 ewangelików, 61 katolików. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) |
+| 1933 | 503 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 440 | Spis powszechny. Cała gmina. [62](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1947 | 54 rodziny | 46 polskich i 8 ukraińskich. [42](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) |
 | 2001 | 38 rodzin | We wsi. Osobno 38 rodzin w Różankowie i 8 w Pędziszewie. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) |
 
@@ -321,7 +323,7 @@ W niemieckich wykazach szukaj zestawu *Rosenfelde, Kreis Schlochau*. Wsi o naz
 
 Urząd stanu cywilnego był w Cierzniach, po niemiecku Peterswalde. Katolicy należeli do parafii w Uniechowie (Heinrichswalde). Ewangelicy najpierw do Ostrzy (Wusters) i Lędyczka (Landeck), a w 1910 roku do Prusinowa (Prützenwalde). [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [21](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [62](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [63](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -602,7 +604,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 61. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) · DE  
    S. 486–487, nr 76 „Rosenfelde”: 472 osoby, 49 domów, 202 urodzone na miejscu; w 1867 roku 447 osób. — Odczyt ze skanu · XII 2026
 
-62. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+62. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Rosenfelde: 1925: 523, 1933: 503, 1939: 440. — Sprawdzono ze źródłem · XII 2026
+
+63. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
