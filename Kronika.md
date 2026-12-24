@@ -371,7 +371,7 @@ Dwór na wschód od wsi. [40](https://www.schlochau.de/index.php/kreis-schlochau
 
 W lutym 1945 roku linia obrony biegła stamtąd wzdłuż rzeki do Rozworów. [58](https://archive.org/details/s.-s.-charlemagne) Miasteczko ma [własną kronikę](https://adamzorib.github.io/ledyczek/).
 
-**Kroniki okolicy** [Cierznie](https://adamzorib.github.io/cierznie/) · [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Cierznie](https://adamzorib.github.io/cierznie/) · [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Bińcze](https://adamzorib.github.io/bincze/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Rozworach z mapy
 
