@@ -312,11 +312,11 @@ Urząd stanu cywilnego, dawniej młyn, w którym trzeba było mleć. [31](https
 
 Tu mieszkali ludzie, których nauczyciel Bongscho leczył kroplami. [25](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) Ma [własną kronikę](https://adamzorib.github.io/uniechow/).
 
-### Majątek Ludwigshof (Ludwigshof)
+### Ludwigshof (Ludwigshof)
 
-Należał do gminy Rosenfelde. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
+Majątek w gminie Rosenfelde. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland)
 
-### Majątek Tannenhof (Tannenhof)
+### Tannenhof (Tannenhof)
 
 Dwór na wschód od wsi. [34](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
@@ -332,7 +332,7 @@ Mapa z 1935 roku. Wchodzimy od strony Cierzni, przechodzimy przez wieś i sch
 
 ### Droga z Cierzni (Weg von Peterswalde)
 
-Tą drogą wożono kiedyś zboże do młyna w Cierzniach. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Tędy najpewniej wożono zboże do młyna w Cierzniach. [8](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [50](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Cmentarz (Friedhof)
 
