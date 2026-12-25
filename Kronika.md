@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · „Wszystko pod niebem marnieje”
 
-Rozwory leżą na południu gminy Debrzno, na skrzyżowaniu dróg, nad rzeką Debrzynką. Do 1945 roku nazywały się Rosenfelde. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Rozwory leżą na południu gminy [Debrzno](https://adamzorib.github.io/debrzno/), na skrzyżowaniu dróg, nad rzeką Debrzynką. Do 1945 roku nazywały się Rosenfelde. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Sołtys Mateusz
 
@@ -375,7 +375,7 @@ Dwór na wschód od wsi. [40](https://www.schlochau.de/index.php/kreis-schlochau
 
 W lutym 1945 roku linia obrony biegła stamtąd wzdłuż rzeki do Rozworów. [58](https://archive.org/details/s.-s.-charlemagne) Miasteczko ma [własną kronikę](https://adamzorib.github.io/ledyczek/).
 
-**Kroniki okolicy** [Cierznie](https://adamzorib.github.io/cierznie/) · [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Bińcze](https://adamzorib.github.io/bincze/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Cierznie](https://adamzorib.github.io/cierznie/) · [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Debrzno](https://adamzorib.github.io/debrzno/) · [Lędyczek](https://adamzorib.github.io/ledyczek/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Rozworach z mapy
 
