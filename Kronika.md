@@ -174,6 +174,10 @@ W 1891 roku towarzystwo rybackie opisało Glavensee, najpewniej to samo jezior
 
 Wiadomość z Rozworów w gazecie z Elbląga, 16 maja 1897 roku. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
 
+### Kolej na papierze
+
+Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Wśród miejscowości, przez które miała iść, gazeta wymieniła też Rozwory. Leżały między Uniechowem a Cierzniami. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Śladu po takich torach nie znaleźliśmy.
+
 ### Bóbr
 
 Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy młynie. [34](https://www.digitale-sammlungen.de/de/view/bsb12059098?page=379) W 1908 roku przelano stary dzwon z miejscowej kaplicy. Nowy ważył około stu kilogramów i dawał dźwięk F. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
@@ -748,6 +752,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
    S. XXX: „Die Dorfschule zu Rosenfelde”. — Odczyt ze skanu · XII 2026
+
+81. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
