@@ -156,6 +156,10 @@ W 1881 roku sąd szukał spadkobierców Rosy, Michaela i Carla Wilhelma Ladwi
 
 Wiosną 1888 roku na polach Rozworów, w dole na kartofle, znaleziono ciało wdowy Gohr z Cierzni. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157) Zabił ją zięć. Jak to wyszło na jaw, opowiada [kronika Cierzni](https://adamzorib.github.io/cierznie/#gohr).
 
+### Jezioro z przywileju
+
+W 1891 roku towarzystwo rybackie opisało Glavensee, najpewniej to samo jezioro, które wieś dostała od Krzyżaków. Miało sześć hektarów i sześć metrów głębokości. Część należała do dóbr Dobrin, a część do trzech gospodarzy z Rozworów. Kiedyś liczyła się trawa dla koni. Teraz zapisano osiem gatunków ryb, do tego raki i nieliczne węgorze. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n133)
+
 ### Piorun
 
 11 maja 1897 roku o czwartej po południu robotnik Friedrich Krause chciał wejść z sieni do izby. W tej chwili trafił go piorun, w lewą stronę piersi. Rodzina znalazła go w sieni. Już nie żył. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
@@ -727,6 +731,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [Die Presse (Toruń), nr 69, marzec 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_069_169661) · DE  
    Żelazny Krzyż drugiej klasy: Richard Kopp, syn gospodarza Theodora Koppa z Rosenfelde, Kreis Schlochau. — Tekst rozpoznany maszynowo · XII 2026
+
+78. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n133) · DE  
+   S. 120: Glavensee koło Rosenfelde, właściciele i ryby. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
