@@ -312,9 +312,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1888** — Na polach Rozworów znaleziono ciało wdowy Gohr. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157)
 
-**11 V 1897** — Piorun zabija robotnika w sieni. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
-
 **1896** — Skorupa z Rozworów trafia do muzeum w Gdańsku. [67](https://polona.pl/preview/6556da02-20e6-4591-9843-4cce0e7e1298)
+
+**11 V 1897** — Piorun zabija robotnika w sieni. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
 
 **1908** — Przelano dzwon z kaplicy. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
