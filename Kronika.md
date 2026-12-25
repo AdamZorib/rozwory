@@ -142,7 +142,7 @@ W 1861 roku właściciel majątku Wittmann z Rozworów został wybrany na roz
 
 W lipcu 1873 roku nauczyciel Bongscho z Rozworów napisał list do sprzedawcy kropli. Pochwalił się, kogo nimi leczył. Oboje chorzy byli z Uniechowa. Stolarzowa Maria Ziegenhagen miała ataki padaczki. Gospodarz Andreas Flotau zaczął się dusić. Wystraszona rodzina posłała wóz po lekarza. „Kiedy przyjechał, atak dawno minął i nie miał już czego zapisywać”. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
 
-List znamy z broszury reklamowej tych kropli. Nie jest dowodem, że działały. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) Kilkanaście lat później uczył tu już Ludwig Neumann. Miał w klasie 88 dzieci. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+List znamy z broszury reklamowej tych kropli. Nie jest dowodem, że działały. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) Kilkanaście lat później uczył tu już Ludwig Neumann. Miał w klasie 88 dzieci. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Już w roku szkolnym 1882/83 jego syn zaczął naukę w progimnazjum w Debrznie. Razem z nim przyjęto dwóch innych chłopców z Rozworów, Neubauera i Templina. [79](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14)
 
 ![List nauczyciela](assets/bongscho1873.webp)
 
@@ -734,6 +734,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 78. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n133) · DE  
    S. 120: Glavensee koło Rosenfelde, właściciele i ryby. — Odczyt ze skanu · XII 2026
+
+79. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) · DE  
+   S. 15: dalszy ciąg listy uczniów przyjętych w roku szkolnym 1882/83. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
