@@ -46,7 +46,7 @@ W 1588 roku Hans i Matthias Golnikowie poprosili o odpis starego przywileju.
 
 To nazwisko wraca w papierach wsi przez prawie osiemdziesiąt lat. Dawid Golnik dostał w 1618 roku młyn po swoim ojcu, też Dawidzie. W dokumencie zapisano go jako Goldenika. Płacił 10 [florenów](https://adamzorib.github.io/czarne/slownik.html#floren) i tuczył wieprza dla zamku. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) W 1664 roku młynarzem był Peter Golnik. Papiery mówiły o 10 florenach, ale zamek „z dawnego zwyczaju” brał 14. „Wieprza przytym karmi”, dopisał urzędnik. [14](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Młyn miał dwóch panów. Stał na granicy, więc połowa zysku szła do zamku w Człuchowie, a połowa do szlachty ze wsi Debrzno, sąsiadki miasta. [14](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Młyn miał dwóch panów. Stał na granicy, więc połowa zysku szła do zamku w [Człuchowie](https://adamzorib.github.io/czluchow/), a połowa do szlachty ze wsi Debrzno, sąsiadki miasta. [14](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Dwaj opiekunowie
 
