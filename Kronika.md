@@ -112,6 +112,12 @@ Młyn jest podpisany osobno, na zachód od wsi Kappe. [59](http://maps.mapywig.o
 
 W 1773 roku w Rozworach były tylko dwa domy katolickie. „Cała reszta luterańska”, zapisał urzędnik. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) W 1789 roku wieś miała 25 [dymów](https://adamzorib.github.io/czarne/slownik.html#dym). [19](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=336) Od 1824 roku ewangelicy należeli do kościoła w Ostrzy. Za konfirmację płacili dwa i pół grosza i gęś. [21](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212) Cały cennik jest w [kronice Prusinowa](https://adamzorib.github.io/prusinowo/).
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Rosenfelde”, najpewniej szkoła wiejska w Rozworach. [80](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) To najstarszy ślad szkoły we wsi, jaki mamy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [80](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Kto widział Bredinga?
 
 8 maja 1835 roku pułk w Gdańsku ogłosił, że szuka podoficera Martina Bredinga. Osiemnaście lat wcześniej zwolnił go do domu, do Rozworów. Teraz przyszła jego kolej na Żelazny Krzyż. Order można było odziedziczyć po zmarłym koledze. [23](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=396)
@@ -289,6 +295,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **27 IV 1713** — Martin Bättin bierze pusty dwór. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 **1773** — Dwa domy katolickie, reszta luterańska. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+**1823** — Szkoła w Rozworach zamawia kronikę wydaną w Królewcu. [80](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36)
 
 **23 V 1824** — Sąd ogłasza licytację sołectwa Müllera. [22](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=326)
 
@@ -737,6 +745,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 79. [Program progimnazjum w Debrznie (Pr. Friedland), 1883](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14) · DE  
    S. 15: dalszy ciąg listy uczniów przyjętych w roku szkolnym 1882/83. — Odczyt ze skanu · XII 2026
+
+80. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) · DE  
+   S. XXX: „Die Dorfschule zu Rosenfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
