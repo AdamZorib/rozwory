@@ -68,6 +68,10 @@ Wieś w spisie dóbr królewskich po wojnie ze Szwedami. [13](https://polona.pl
 
 W 1690 roku sołtysem był Michael Neumann. [15](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=169) W pierwszej połowie XVIII wieku miasto Debrzno długo kłóciło się o granicę z Rozworami i ze Strzeczoną. W miejskim archiwum zostały po tym 22 pisma. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=13)
 
+W 1721 roku trzej starzy mieszczanie, najstarszy miał 86 lat, przysięgli, że granica zawsze biegła tak samo. Rozwory się zgodziły. Poprosiły tylko o drogę do małego stawu, żeby poić bydło. Miasto pozwoliło, ale drogę kazało zrobić na polu wsi. [64](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+
+Pięć lat później miasto odmówiło wsi pastwiska. „Miasteczko żyje tylko z roli i bydła”, tłumaczyło. We wrześniu 1745 roku ludzie z Rozworów, z namowy sołtysa Raddatza, pobili miejskiego strażnika Redlina. Chciał zająć ich bydło, bo pasło się na miejskiej ziemi. [64](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+
 ### Nie ma domu ani stodoły
 
 27 kwietnia 1713 roku Martin Bättin dostał umowę na pusty dwór po Pawle Bättinie. Nie było tam domu ani stodoły. Przez długą wojnę zamkowi brakowało pieniędzy, żeby zająć się takimi dworami. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
@@ -325,7 +329,7 @@ W niemieckich wykazach szukaj zestawu *Rosenfelde, Kreis Schlochau*. Wsi o naz
 
 Urząd stanu cywilnego był w Cierzniach, po niemiecku Peterswalde. Katolicy należeli do parafii w Uniechowie (Heinrichswalde). Ewangelicy najpierw do Ostrzy (Wusters) i Lędyczka (Landeck), a w 1910 roku do Prusinowa (Prützenwalde). [36](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n63/mode/1up) [35](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n69/mode/1up) [21](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=212)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -612,7 +616,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 63. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Rozwory_pomorskie) · PL  
    Mieszkańcy w spisach powszechnych: 266 w 2002 roku i 244 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+64. [P. Brennecke, Urkunden der Stadt Pr. Friedland aus den Jahren 1650–1750, program progimnazjum, 1886](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14) · DE  
+   S. 14–15: spory miasta ze Strzeczoną i Rozworami o łąki, las Below i Rehwinkel, 1717–1752. — Odczyt ze skanu · XII 2026
+
+65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
