@@ -6,6 +6,16 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Rozwory leżą na południu gminy [Debrzno](https://adamzorib.github.io/debrzno/), na skrzyżowaniu dróg, nad rzeką Debrzynką. Do 1945 roku nazywały się Rosenfelde. [2](https://polona.pl/preview/99632b29-96ee-4580-bfce-e6edf7f204bb) [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
+### Skorupa w muzeum
+
+W 1896 roku pan Dogs z Chojnic podarował muzeum w Gdańsku kawałek glinianego naczynia z Rozworów. Naczynie miało ozdobę typową dla dawnych grodów. [67](https://polona.pl/preview/6556da02-20e6-4591-9843-4cce0e7e1298) Była to taśma z siedmiu linii. W spisie z 1930 roku archeolog zaliczył to miejsce do osad z wczesnego średniowiecza. [68](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f)
+
+![Dar pana Dogsa](assets/skorupa1896.webp)
+
+Wzmianka o skorupie z Rosenfelde w sprawozdaniu gdańskiego muzeum. [67](https://polona.pl/preview/6556da02-20e6-4591-9843-4cce0e7e1298)
+
+Ludzie mieszkali tu więc pewnie na długo przed pierwszym dokumentem wsi. Gdzie dokładnie znaleziono skorupę, nie wiemy.
+
 ### Sołtys Mateusz
 
 Najstarszy dokument wsi zaczyna się jak kazanie. „Pokolenie przychodzi i pokolenie odchodzi, a wszystko pod niebem z obrotem planet marnieje”. Dlatego, tłumaczy pisarz, trzeba rzeczy ważne spisać i przyłożyć pieczęć. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -33,6 +43,16 @@ Przywilej wielkiego mistrza dla Tylena w druku z 1921 roku. [5](https://polon
 ### Osiem łanów za dużo
 
 Między 1377 a 1382 rokiem zmierzono pola na nowo. Wyszło osiem łanów więcej, niż zapisano. Komtur Konrad von Wallenrode zostawił je ludziom, „aby tym łatwiej płacili czynsz”. Mieli za nie dawać prawie pięć marek rocznie. Obiecał też, że jeśli następny pomiar znów pokaże więcej, ta ziemia także będzie ich. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Porwane wozy
+
+Około 1415 roku ludzie Grudzińskiego z Falmierowa napadli w Rozworach na konie i wozy. Uprowadzili je do Brostowa. Ktoś ruszył w pogoń i dogonił napastników. Wtedy oni zawrócili i ciężko pobili tych, którzy ich ścigali. [66](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=79)
+
+![Konie i wozy](assets/napad1415.webp)
+
+Opis napadu na Rosenfelde w książce z 1867 roku, za krzyżackimi księgami szkód. [66](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=79)
+
+Wieś leżała wtedy w państwie krzyżackim, blisko granicy z Polską. Rabowano po obu stronach. Krzyżacy zapisywali straty w osobnych księgach i stąd znamy tę historię. [66](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=79) Dokładnej daty napadu nie znamy.
 
 ## 1454–1772 · Katolik, ewangelik i dziurawy dach
 
@@ -112,11 +132,15 @@ Mimo to wieś rosła. W 1847 roku miała 255 mieszkańców, w grudniu 1867 r
 
 Parobek Joseph Glatczynski służył wcześniej w Rozworach. W styczniu 1852 roku skazano go na czternaście dni aresztu za wybryk na ulicy. Nie poszedł odsiedzieć kary. Ukrywał się w powiatach złotowskim i szczecineckim. W 1853 roku szukano go listem gończym. [26](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=263)
 
+### Rozjemca Wittmann
+
+W 1861 roku właściciel majątku Wittmann z Rozworów został wybrany na rozjemcę dla gminy [Uniechów](https://adamzorib.github.io/uniechow/). [69](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) Rozjemca godził sąsiadów, zanim poszli do sądu. W listopadzie 1878 roku kłopot miał Wittmann z wybudowania, może ten sam człowiek. Urząd ogłosił, że wśród jego koni wybuchła nosacizna, groźna choroba zakaźna. [70](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=352) Ile koni stracił, nie wiemy.
+
 ## 1871–1918 · Lekarz przyjechał za późno
 
 ### Krople nauczyciela
 
-W lipcu 1873 roku nauczyciel Bongscho z Rozworów napisał list do sprzedawcy kropli. Pochwalił się, kogo nimi leczył. Oboje chorzy byli z [Uniechowa](https://adamzorib.github.io/uniechow/). Stolarzowa Maria Ziegenhagen miała ataki padaczki. Gospodarz Andreas Flotau zaczął się dusić. Wystraszona rodzina posłała wóz po lekarza. „Kiedy przyjechał, atak dawno minął i nie miał już czego zapisywać”. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
+W lipcu 1873 roku nauczyciel Bongscho z Rozworów napisał list do sprzedawcy kropli. Pochwalił się, kogo nimi leczył. Oboje chorzy byli z Uniechowa. Stolarzowa Maria Ziegenhagen miała ataki padaczki. Gospodarz Andreas Flotau zaczął się dusić. Wystraszona rodzina posłała wóz po lekarza. „Kiedy przyjechał, atak dawno minął i nie miał już czego zapisywać”. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
 
 List znamy z broszury reklamowej tych kropli. Nie jest dowodem, że działały. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) Kilkanaście lat później uczył tu już Ludwig Neumann. Miał w klasie 88 dzieci. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
@@ -132,6 +156,14 @@ W 1881 roku sąd szukał spadkobierców Rosy, Michaela i Carla Wilhelma Ladwi
 
 Wiosną 1888 roku na polach Rozworów, w dole na kartofle, znaleziono ciało wdowy Gohr z Cierzni. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157) Zabił ją zięć. Jak to wyszło na jaw, opowiada [kronika Cierzni](https://adamzorib.github.io/cierznie/#gohr).
 
+### Piorun
+
+11 maja 1897 roku o czwartej po południu robotnik Friedrich Krause chciał wejść z sieni do izby. W tej chwili trafił go piorun, w lewą stronę piersi. Rodzina znalazła go w sieni. Już nie żył. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
+
+![Piorun w sieni](assets/piorun1897.webp)
+
+Wiadomość z Rozworów w gazecie z Elbląga, 16 maja 1897 roku. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
+
 ### Bóbr
 
 Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy młynie. [34](https://www.digitale-sammlungen.de/de/view/bsb12059098?page=379) W 1908 roku przelano stary dzwon z miejscowej kaplicy. Nowy ważył około stu kilogramów i dawał dźwięk F. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
@@ -144,7 +176,7 @@ W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczn
 
 ### Osiemdziesięcioro dzieci
 
-W 1925 roku wieś miała 515 mieszkańców, najwięcej ze wszystkich spisów, które znamy. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Dwa lata później do szkoły chodziło 80 dzieci. Uczyło je dwóch nauczycieli. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W 1928 roku gospodarz Johannes Drews kandydował do niemieckiego parlamentu. Był drugi na liście swojej partii. [39](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=207) Czy został posłem, nie sprawdziliśmy.
+W 1925 roku wieś miała 515 mieszkańców, najwięcej ze wszystkich spisów, które znamy. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Dwa lata później do szkoły chodziło 80 dzieci. Uczyło je dwóch nauczycieli. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W 1928 roku gospodarz Johannes Drews kandydował do niemieckiego parlamentu. Był drugi na liście swojej partii. [39](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=207) Posłem nie został. W spisie wybranych jego nazwiska nie ma. [71](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=311)
 
 ![Skrzyżowanie i jezioro](assets/mapa1935.webp)
 
@@ -153,6 +185,8 @@ Rosenfelde na mapie 1∶25 000. Na południu młyn nad rzeką. [60](http://maps.
 ### Pomnik
 
 We wsi zachował się pomnik mieszkańców, którzy zginęli w pierwszej wojnie światowej. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+Znamy dwóch żołnierzy ze wsi. August Linse służył w batalionie strzelców z Chełmna. Zginął na początku wojny. 17 września 1914 roku jego nazwisko było w gazecie na liście strat. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774) Richard Kopp, syn gospodarza Theodora Koppa, dostał Żelazny Krzyż drugiej klasy. Gazeta napisała o tym w marcu 1916 roku. [77](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_069_169661)
 
 ### Szesnastoletni Roman
 
@@ -194,6 +228,16 @@ W 2001 roku mieszkańcy byli najbardziej dumni ze świetlicy. „Można w nie
 
 W czerwcu 2004 roku Polacy pierwszy raz wybierali posłów do Parlamentu Europejskiego. W Rozworach głosować mogło 498 osób, najpewniej także z sąsiednich wsi. Do południa przyszło dziewięć. W komisji siedziało ich jedenaście. Za ten dzień każdy dostał 140 złotych. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
+### Mikołaj w lutym
+
+W 2005 roku święty Mikołaj przyjechał do Rozworów dopiero w lutym. Przywiózł paczki dla ponad siedemdziesięciorga dzieci z sołectwa. Były konkursy i tańce przy „Kaczuchach”. Potem bawili się sami dorośli, do czwartej nad ranem. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81769)
+
+### Listonosz
+
+Latem 2006 roku reporter usiadł z sołtysem Tadeuszem Żebrykiem przed jego domem. Przyszedł listonosz i przyniósł gazetę. Jeździł tu od dwunastu lat i znał prawie wszystkich. „Nie tylko doręcza, lecz i wyręcza ludzi”, powiedział sołtys. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+Chodziło o sprawy, dla których trzeba by jechać do miasta: o pismo do zawiezienia albo o aptekę. „Ludzie tu dobrzy, ale często biedni”, tłumaczył listonosz. Wyjazd kosztował parę złotych, więc „lepiej kupić za nie chleb”. Autobusów było „jak na lekarstwo”. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
 ### Dwa psy
 
 Pod koniec zimy 2009 roku myśliwy znalazł koło wsi dwa psy złapane w druciane pętle. Jeden jeszcze żył i wrócił do właściciela. Pętle stały w krzakach niedaleko jego domu. W pierwszy dzień wiosny myśliwi przeszukali okolicę i zebrali piętnaście takich pułapek. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347)
@@ -203,6 +247,10 @@ Pod koniec zimy 2009 roku myśliwy znalazł koło wsi dwa psy złapane w druci
 W 2009 roku do mieszkańca Rozworów, któremu pomagała opieka społeczna, przyjechali chłopcy z ośrodka wychowawczego w Debrznie. Wyremontowali mu dom. Rok później wrócili zrobić porządki i zobaczyli zepsuty wóz. Gospodarz miał konia, ale bez wozu nie mógł pracować. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82453) [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
 Wychowawczyni zapytała jednego z chłopców, czy da radę. „Pani, nie takie rzeczy robiłem”, usłyszała. I naprawili. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+### „Rozstajemy się w zgodzie”
+
+Jesienią 2010 roku mieszkańcy sąsiedniej Głównej postanowili mieć własne sołectwo. Do tej pory należeli do Rozworów. „Rozstajemy się w zgodzie”, powiedziała sołtys Rozworów Irena Kaszubowska. W jej sołectwie zostały dwie wsie: Rozwory i Pędziszewo. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
 
 ### Dziś
 
@@ -219,6 +267,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **25 I 1366** — Komtur odnawia przywilej wsi. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1377–1382** — Nowy pomiar i osiem łanów nadwyżki. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**ok. 1415** — Ludzie z Falmierowa porywają konie i wozy. [66](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=79)
 
 **1572** — Sołtys przysięga, że dwie karczmy nie szynkowały. [10](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
 
@@ -242,13 +292,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1853** — List gończy za Josephem Glatczynskim. [26](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=263)
 
+**1861** — Wittmann zostaje rozjemcą dla gminy Uniechów. [69](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173)
+
 **23 VII 1873** — List nauczyciela Bongscho. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
 
 **1881** — Sąd szuka spadkobierców Ladwigów. [30](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=320)
 
 **1888** — Na polach Rozworów znaleziono ciało wdowy Gohr. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157)
 
+**11 V 1897** — Piorun zabija robotnika w sieni. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
+
+**1896** — Skorupa z Rozworów trafia do muzeum w Gdańsku. [67](https://polona.pl/preview/6556da02-20e6-4591-9843-4cce0e7e1298)
+
 **1908** — Przelano dzwon z kaplicy. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+**17 IX 1914** — August Linse na liście poległych. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774)
 
 **1925** — 515 mieszkańców, najwięcej w spisach. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
@@ -268,9 +326,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 2004** — Do południa głosuje dziewięć osób. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
+**II 2005** — Mikołaj przyjeżdża do dzieci w lutym. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81769)
+
+**VIII 2006** — Reporter rozmawia z listonoszem i sołtysem. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
 **III 2009** — Myśliwi zbierają pod wsią 15 pułapek na zwierzęta. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347)
 
 **VII 2010** — Chłopcy z Debrzna naprawiają wóz. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+
+**X 2010** — Główna odchodzi do własnego sołectwa. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
 
 ## Liczby, nazwy, osoby
 
@@ -313,9 +377,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Martin Breding** — podoficer szukany w 1835 roku
 
+**Wittmann** — właściciel majątku, rozjemca w 1861 roku
+
 **Bongscho** — nauczyciel w 1873 roku
 
+**Friedrich Krause** — robotnik, zginął od pioruna w 1897 roku
+
 **Katritzki i Lambrecht** — właściciele majątków w 1914 roku
+
+**August Linse i Richard Kopp** — żołnierze pierwszej wojny światowej
 
 **Johannes Drews** — gospodarz, kandydat w wyborach w 1928 roku
 
@@ -621,6 +691,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+66. [F. W. F. Schmitt, Geschichte des Deutsch-Croner Kreises, 1867](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=79) · DE  
+   S. 71, za krzyżackimi księgami szkód: ludzie Grudzińskiego z Falmierowa napadli na konie i wozy w Rosenfelde koło Pr. Friedland, zabrali je do Brostowa i pobili ścigających. — Odczyt ze skanu · XII 2026
+
+67. [Sprawozdanie zarządu zbiorów Muzeum Prowincjonalnego w Gdańsku za 1896 rok (Amtlicher Bericht)](https://polona.pl/preview/6556da02-20e6-4591-9843-4cce0e7e1298) · DE  
+   S. 48 (obraz 52): pan Dogs z Chojnic podarował skorupę z ornamentem grodziskowym z Rosenfelde, Kr. Schlochau. — Odczyt ze skanu · XII 2026
+
+68. [W. Łęga, Kultura Pomorza we wczesnem średniowieczu, Roczniki Towarzystwa Naukowego w Toruniu 36, 1930](https://polona.pl/preview/cc4867d3-4135-4f9e-a1b8-078921572c3f) · PL  
+   S. 374, nr 94: ceramika zdobiona taśmą siedmiolinijną, muzeum w Gdańsku nr 4525; s. 434, nr 336: „Rosenfelde. Osada”. — Tekst rozpoznany maszynowo · XII 2026
+
+69. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1861, s. 89](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=173) · DE  
+   Lista wybranych rozjemców: właściciel majątku Wittmann z Rosenfelde dla gminy Heinrichswalde. — Odczyt ze skanu · XII 2026
+
+70. [Amtsblatt der Königlichen Regierung zu Marienwerder, 1878](https://www.digitale-sammlungen.de/de/view/bsb11370493?page=352) · DE  
+   23 listopada 1878: nosacizna wśród koni Wittmanna na wybudowaniu Rosenfelde, Kr. Schlochau. — Odczyt ze skanu · XII 2026
+
+71. [Reichstags-Handbuch, IV kadencja, 1928](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=311) · DE  
+   Alfabetyczny spis posłów: po Drewitzu od razu von Dryander, Johannesa Drewsa nie ma. — Tekst rozpoznany maszynowo · XII 2026
+
+72. [Dziennik Bałtycki, dodatek człuchowski, 11 II 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81769) · PL  
+   „Rozwory. Mikołaj dotarł”: spóźnione paczki dla ponad 70 dzieci i zabawa dorosłych do czwartej nad ranem. — Tekst rozpoznany maszynowo · XII 2026
+
+73. [Dziennik Bałtycki, dodatek człuchowski, 11 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) · PL  
+   „Ludzie zejdźcie z drogi... bo listonosz jedzie”: rozmowa z listonoszem i sołtysem Rozworów. — Tekst rozpoznany maszynowo · XII 2026
+
+74. [Dziennik Bałtycki, dodatek człuchowski, 15 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649) · PL  
+   Główna odłącza się od sołectwa Rozwory; wypowiedź Ireny Kaszubowskiej, sołtys Rozworów. — Tekst rozpoznany maszynowo · XII 2026
+
+75. [Altpreußische Zeitung (Elbląg), nr 114, 16 V 1897](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5) · DE  
+   Rosenfelde (Kreis Schlochau), 11 maja: piorun zabił w sieni robotnika Friedricha Krausego. — Odczyt ze skanu · XII 2026
+
+76. [Die Presse (Toruń), nr 218, 17 IX 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774) · DE  
+   Lista strat: strzelec August Linse z Rosenfelde, Kreis Schlochau, rezerwowy batalion strzelców nr 2, zginął. — Tekst rozpoznany maszynowo · XII 2026
+
+77. [Die Presse (Toruń), nr 69, marzec 1916](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_069_169661) · DE  
+   Żelazny Krzyż drugiej klasy: Richard Kopp, syn gospodarza Theodora Koppa z Rosenfelde, Kreis Schlochau. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
