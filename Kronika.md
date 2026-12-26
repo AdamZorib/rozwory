@@ -528,7 +528,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1818 | 211 | 31 dymów. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) |
 | 1847 | 255 | 33 domy. W młynie osobno 7 osób. [24](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=585) |
-| przed 1867 | 424 | 45 domów. 345 ewangelików, 83 katolików. Suma wyznań w źródle nie zgadza się z liczbą mieszkańców. Druk z 1868 roku. [28](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
+| 1864 | 424 | 45 domów. 345 ewangelików, 83 katolików. Suma wyznań w źródle nie zgadza się z liczbą mieszkańców. Druk z 1868 roku. [28](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n227/mode/1up) |
 | 1867 | 447 | Spis powszechny. [63](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1871 | 472 | 49 domów. 374 ewangelików, 87 katolików, 11 Żydów. [63](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500) |
 | 1885 | 445 | 381 ewangelików, 64 katolików. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
