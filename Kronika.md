@@ -298,7 +298,7 @@ Na kurs chodził młody rolnik, którego żona skończyła cztery klasy. On wsty
 
 W 1969 roku Roman Skwiercz był sołtysem od piętnastu lat. Miał 15 hektarów, pięcioro dzieci i jedenaście społecznych funkcji. „Sąsiedzi nalegają i jak jeden głosują na mnie”, tłumaczył. Żona wypominała mu te jedenaście funkcji. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
-Namówił wieś, żeby zbudowała świetlicę. Urzędnicy uważali, że czterdziestu zagrodom wystarczy szkoła z czterema klasami. Rozwory chciały ośmiu. Na nową szkołę mieszkańcy zwieźli 35 tysięcy cegieł z rozbiórki i wykopali fundamenty. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) W 1972 roku zaplanowano jeszcze nowy sklep. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71941)
+Namówił wieś, żeby zbudowała świetlicę. Urzędnicy uważali, że czterdziestu zagrodom wystarczy szkoła z czterema klasami. Rozwory chciały ośmiu. Na nową szkołę mieszkańcy zwieźli 35 tysięcy cegieł z rozbiórki i wykopali fundamenty. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) W 1972 roku zaplanowano jeszcze nowy sklep. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71941) W konkursie gminnej spółdzielni z Debrzna na najczystszy sklep w 1985 roku Rozwory były pierwsze wśród wsi gminy, przed Cierzniami i Strzeczoną. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3527)
 
 W lutym 1972 roku zakład energetyczny ogłosił, że od 1 marca zamyka posterunek w Debrznie. Awarie prądu z Rozworów miał odtąd przyjmować posterunek w [Czarnem](https://adamzorib.github.io/czarne/), czynny od siódmej do piętnastej. Potem trzeba było dzwonić do [Człuchowa](https://adamzorib.github.io/czluchow/). [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71514)
 
@@ -443,6 +443,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 III 1972** — Awarie prądu ma odtąd przyjmować posterunek w Czarnem. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71514)
 
 **1984** — Nowa droga do ośrodka zdrowia w Cierzniach. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3339)
+
+**I 1986** — Sklep w Rozworach uznany za najczystszy wśród wsi gminy Debrzno. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3527)
 
 **12 I 2001** — Reporter w Rozworach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
@@ -945,6 +947,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [„Deutscher Reichsanzeiger”, 26 I 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZDOZCQWKPSQGMSMF7Z7F4BRN2QBQMVK?issuepage=16) · DE  
    S. 16: układ zatwierdzony 30 grudnia 1931 roku — Odczyt ze skanu · XII 2026
+
+108. [Głos Pomorza, 9 I 1986, nr 7 (10436)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3527) · PL  
+   S. 8: wynik konkursu na najczystszy sklep Gminnej Spółdzielni w Debrznie w 1985 roku. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
