@@ -166,6 +166,10 @@ Wiosną 1888 roku na polach Rozworów, w dole na kartofle, znaleziono ciało w
 
 W 1891 roku towarzystwo rybackie opisało Glavensee, najpewniej to samo jezioro, które wieś dostała od Krzyżaków. Miało sześć hektarów i sześć metrów głębokości. Część należała do dóbr Dobrin, a część do trzech gospodarzy z Rozworów. Kiedyś liczyła się trawa dla koni. Teraz zapisano osiem gatunków ryb, do tego raki i nieliczne węgorze. [78](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n133)
 
+### Naczelnik Wittmann
+
+W październiku 1893 roku naczelnik gminy Wittmann z Rozworów został urzędnikiem stanu cywilnego. Jego okręg nazywał się Peterswalde, czyli [Cierznie](https://adamzorib.github.io/cierznie/). [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n4) Tacy urzędnicy spisywali urodzenia, śluby i zgony. W grudniu 1900 roku Wittmanna, właściciela majątku z Rozworów, wybrano do sejmiku powiatowego. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4) To najpewniej ten sam człowiek. Czy był krewnym rozjemcy, nie wiemy.
+
 ### Piorun
 
 11 maja 1897 roku o czwartej po południu robotnik Friedrich Krause chciał wejść z sieni do izby. W tej chwili trafił go piorun, w lewą stronę piersi. Rodzina znalazła go w sieni. Już nie żył. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
@@ -173,6 +177,20 @@ W 1891 roku towarzystwo rybackie opisało Glavensee, najpewniej to samo jezior
 ![Piorun w sieni](assets/piorun1897.webp)
 
 Wiadomość z Rozworów w gazecie z Elbląga, 16 maja 1897 roku. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
+
+### Czworo dzieci w drodze
+
+28 września 1897 roku matka była w pracy. Czworo dzieci robotnika Sporsa z Rozworów wyszło wtedy z domu. Najmłodsze miało dwa lata, najstarsze jedenaście. Doszły do ciotki w Okonku i tam przenocowały. Potem po cichu wyszły i od niej. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762/page/n4)
+
+Podobno widziano je w Podgajach, w Jastrowiu i w [Lędyczku](https://adamzorib.github.io/ledyczek/). Na początku października dalej ich szukano. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762/page/n4) Późniejszej wiadomości nie znaleźliśmy.
+
+### Sześć miesięcy
+
+Johann Born z Rozworów miał kiedyś własne gospodarstwo. W kwietniu 1895 roku ogłosił, że nie ma z czego spłacić długów. Majątku było tak mało, że sąd nawet nie zaczął postępowania. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
+
+12 listopada 1897 roku Born stanął przed sądem przysięgłych w Chojnicach. Był już robotnikiem. Oskarżono go o oszukańcze bankructwo. Miał spłacić przed innymi brata Alberta i jeszcze jednego człowieka, chociaż wiedział, że nie starczy dla wszystkich. Miał też ukryć część swoich rzeczy, a karczmarz Johann Gaenger miał mu w tym pomóc. Gaenger tłumaczył, że nic nie wiedział o zbliżającym się bankructwie. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
+
+Przysięgli uznali obu za winnych, ale znaleźli okoliczności łagodzące. Born dostał sześć miesięcy więzienia, karczmarz pięć. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
 
 ### Kolej na papierze
 
@@ -186,9 +204,31 @@ Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy mły
 
 Rozwory, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
 
+### Za mały orzeł
+
+We wrześniu 1912 roku P., właściciel majątku w Rozworach, zastrzelił dużego ptaka. Gazeta nazwała go orłem przednim i „rzadką zdobyczą”. Rozpiętość skrzydeł wynosiła półtora metra. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_221_166719/page/n5) Orzeł przedni ma ich zwykle około dwóch. [91](https://pl.wikipedia.org/wiki/Orze%C5%82_przedni) Może więc był to inny ptak albo źle go zmierzono.
+
+![„Seltene Jagdbeute”](assets/u_orzel1912.webp)
+
+Po polsku: rzadka zdobycz myśliwska. „Steinadler” to orzeł przedni. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_221_166719/page/n5)
+
 ### Dwa telefony
 
 W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [57](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) Katritzki przyszedł z Chojnic i kupił majątek od Hochbauma w czerwcu 1912 roku. Dał około 160 000 marek za 360 mórg, czyli ponad 90 hektarów. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) Dwa tygodnie wcześniej gazeta pisała, że Hochbaum sprzedał ziemię Garschkemu ze wsi. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) Dlaczego kupił ją ktoś inny, nie wiemy. W czerwcu 1914 roku majątek Katritzkiego miał już nowego właściciela. Kupił go za 170 000 marek Drews z Gniezna, który żył z kapitału. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5) W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [56](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 87 wpisów z miejscem Rosenfelde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Rotenfelde. To 68 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 18 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: August Linsa, Ernst Borgenhagen. Z 1915 roku: Emil Redmann, Helmut Barke, Gustav Redmann, Gustav Beltz, Albert Roß. Z 1916 roku: Otto Nöske, Albert Schill, Eduard Binkowski, Albert Krause. Z 1917 roku: Ernst Pöplau, Johann Matz. Z 1918 roku: Emil Roß, Johann Semrau, Karl Fenske, Karl Borkenhagen. Z 1919 roku: Bruno Arndt. Przy nazwiskach Albert Roß i Helmut Barke (także: Bahrke) późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [93](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej. August Linsa to najpewniej August Linse, o którym piszemy przy pomniku. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774)
+
+Gustav Wruck jest na listach rannych cztery razy, raz w 1916 i trzy razy w 1918 roku. To najpewniej wciąż ten sam człowiek. Nazwisko Born nosi na listach osiem osób. [93](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+### Nauczyciel Zimmermann
+
+Eugen Zimmermann był nauczycielem w Rozworach. Poszedł na wojnę jako rezerwista, do pułku numer 21. 29 stycznia 1915 roku gazeta z Torunia wymieniła go wśród poległych. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_024_168897/page/n2)
+
+W czerwcu na liście strat pojawił się zabity Eugen Zimmermann z 21. rezerwowego pułku piechoty. Przy nim stoi miejscowość Oberbergheim, najpewniej Oberhergheim w Alzacji. [93](https://doi.org/10.5281/zenodo.18330751) To może być ten sam człowiek, ale pewności nie ma.
 
 ## 1918–1945 · Nad Debrzynką
 
@@ -204,7 +244,7 @@ Rosenfelde na mapie 1∶25 000. Na południu młyn nad rzeką. [60](http://maps
 
 We wsi zachował się pomnik mieszkańców, którzy zginęli w pierwszej wojnie światowej. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
-Znamy dwóch żołnierzy ze wsi. August Linse służył w batalionie strzelców z Chełmna. Zginął na początku wojny. 17 września 1914 roku jego nazwisko było w gazecie na liście strat. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774) Richard Kopp, syn gospodarza Theodora Koppa, dostał Żelazny Krzyż drugiej klasy. Gazeta napisała o tym w marcu 1916 roku. [77](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_069_169661)
+O dwóch innych żołnierzach ze wsi też wiemy trochę więcej. August Linse służył w batalionie strzelców z Chełmna. Zginął na początku wojny. 17 września 1914 roku jego nazwisko było w gazecie na liście strat. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774) Richard Kopp, syn gospodarza Theodora Koppa, dostał Żelazny Krzyż drugiej klasy. Gazeta napisała o tym w marcu 1916 roku. [77](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_069_169661)
 
 ### Szesnastoletni Roman
 
@@ -212,7 +252,7 @@ W 1941 roku do pracy w niemieckim majątku w tej okolicy wywieziono szesnast
 
 ### Luty 1945
 
-W lutym 1945 roku rzeka była linią obrony. Od [Lędyczka](https://adamzorib.github.io/ledyczek/) aż po Rozwory pilnowali jej łotewscy żołnierze w niemieckiej służbie. [58](https://archive.org/details/s.-s.-charlemagne) 24 lutego wieś zajęły wojska radzieckie. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Jak wyglądał ten dzień, nie wiemy.
+W lutym 1945 roku rzeka była linią obrony. Od Lędyczka aż po Rozwory pilnowali jej łotewscy żołnierze w niemieckiej służbie. [58](https://archive.org/details/s.-s.-charlemagne) 24 lutego wieś zajęły wojska radzieckie. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Jak wyglądał ten dzień, nie wiemy.
 
 ## Od 1945 · „To pan mi otworzył okno na świat”
 
@@ -320,17 +360,29 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1888** — Na polach Rozworów znaleziono ciało wdowy Gohr. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157)
 
+**X 1893** — Naczelnik Wittmann zostaje urzędnikiem stanu cywilnego. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n4)
+
 **1896** — Skorupa z Rozworów trafia do muzeum w Gdańsku. [67](https://polona.pl/preview/6556da02-20e6-4591-9843-4cce0e7e1298)
 
 **11 V 1897** — Piorun zabija robotnika w sieni. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
+
+**28 IX 1897** — Czworo dzieci robotnika Sporsa wychodzi z domu. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762/page/n4)
+
+**12 XI 1897** — Johann Born skazany w Chojnicach na sześć miesięcy. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
 
 **1908** — Przelano dzwon z kaplicy. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
 **VI 1912** — Katritzki z Chojnic kupuje majątek. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1)
 
+**IX 1912** — Właściciel majątku strzela do orła. [90](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_221_166719/page/n5)
+
 **VI 1914** — Majątek Katritzkiego kupuje Drews z Gniezna. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5)
 
 **17 IX 1914** — August Linse na liście poległych. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774)
+
+**1914–1919** — Listy strat z wojny. Przy 18 nazwiskach słowo „nie żyje”. [93](https://doi.org/10.5281/zenodo.18330751)
+
+**I 1915** — Nauczyciel Eugen Zimmermann na liście poległych. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_024_168897/page/n2)
 
 **1925** — 515 mieszkańców, najwięcej w spisach. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
@@ -777,6 +829,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 85. [„Die Presse”, Toruń, nr 138, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5) · DE  
    Wiadomość z Gniezna z 14 czerwca: Drews kupuje majątek Katritzkiego — Odczyt ze skanu · XII 2026
+
+86. [„Der Gesellige”, Grudziądz, nr 248, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n4) · DE  
+   Wittmann, naczelnik gminy Rosenfelde, zostaje urzędnikiem stanu cywilnego okręgu Peterswalde — Odczyt ze skanu · XII 2026
+
+87. [„Der Gesellige”, Grudziądz, nr 294, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4) · DE  
+   Wiadomość z Człuchowa z 13 grudnia: wybrani do sejmiku powiatowego — Odczyt ze skanu · XII 2026
+
+88. [„Der Gesellige”, Grudziądz, nr 238, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762/page/n4) · DE  
+   Wiadomość z Człuchowa z 7 października: czworo dzieci wyszło z domu — Odczyt ze skanu · XII 2026
+
+89. [„Der Gesellige”, Grudziądz, nr 268, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1) · DE  
+   Wiadomość z Chojnic z 12 listopada: proces Johanna Borna i Johanna Gaengera — Odczyt ze skanu · XII 2026
+
+90. [„Die Presse”, Toruń, nr 221, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_221_166719/page/n5) · DE  
+   Wiadomość z Debrzna z 17 września: rzadka zdobycz na polowaniu — Odczyt ze skanu · XII 2026
+
+91. [Wikipedia, „Orzeł przedni”](https://pl.wikipedia.org/wiki/Orze%C5%82_przedni) · PL  
+   Rozpiętość skrzydeł: około 190–225 centymetrów — Odczyt · XII 2026
+
+92. [„Die Presse”, Toruń, nr 24, 1915](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_024_168897/page/n2) · DE  
+   Lista poległych z 28 stycznia: nauczyciel Eugen Zimmermann z Rosenfelde w powiecie człuchowskim — Odczyt ze skanu · XII 2026
+
+93. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks niemieckich list strat: 87 wpisów z miejscem Rosenfelde, Kreis Schlochau, 68 różnych nazwisk z imieniem, 18 ze słowem „tot”. Także z przekręconą nazwą, na przykład Rotenfelde. Wpisów bez nazwy powiatu nie liczono. Osobno: Eugen Zimmermann, Oberbergheim, Gebweiler, 21. rezerwowy pułk piechoty, „tot”, lista z 17 czerwca 1915. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
