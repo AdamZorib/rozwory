@@ -182,6 +182,10 @@ Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Wśród 
 
 Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy młynie. [34](https://www.digitale-sammlungen.de/de/view/bsb12059098?page=379) W 1908 roku przelano stary dzwon z miejscowej kaplicy. Nowy ważył około stu kilogramów i dawał dźwięk F. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
+### Koniec wspólnej kasy
+
+Rozwory, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
+
 ### Dwa telefony
 
 W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [57](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [56](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
@@ -755,6 +759,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
    Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
+
+82. [„Der Gesellige”, Grudziądz, nr 271, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 16 listopada: koniec wspólnej kasy — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
