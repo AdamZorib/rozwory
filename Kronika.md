@@ -368,6 +368,12 @@ W 1984 roku Roman Skwiercz zebrał z hektara ponad 300 kwintali ziemniaków, 
 
 W 2001 roku mieszkańcy byli najbardziej dumni ze świetlicy. „Można w niej urządzić wesele na 100–120 osób”, mówił sołtys Tadeusz Żebryk. Jeden z mieszkańców powiedział co innego: „Życie na wsi wymiera”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
+### Wieś do skreślenia
+
+Między Debrznem a Rozworami leżały Rozdoły. Opustoszały na początku lat dziewięćdziesiątych, kiedy zlikwidowano pobliski PGR. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) W styczniu 2001 roku był tam zameldowany już tylko jeden mieszkaniec. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) Trzy lata później po wsi została już tylko „sterta gruzu i pozostałości po fundamentach”. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
+
+Burmistrz Debrzna Mirosław Burak chciał skreślić Rozdoły ze spisu miejscowości. „Nie wierzę, aby ktokolwiek chciał tu jeszcze zamieszkać”, powiedział. Wójt gminy Rzeczenica, Lech Jabłoński, był innego zdania. „Miejscowość i jej nazwa nie dotyczy ludzi, ale pewnego terenu”, mówił. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) U niego kiedyś skreślono Rzewnicę i był z tym kłopot. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) Opowiada o nim [kronika Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Nazwa Rozdoły nie zniknęła od razu. W czerwcu 2010 roku gazeta wymieniła niezamieszkałe Rozdoły wśród jedenastu miejscowości sołectwa Grzymisław. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
+
 ### Dziewięć głosów
 
 W czerwcu 2004 roku Polacy pierwszy raz wybierali posłów do Parlamentu Europejskiego. W Rozworach głosować mogło 498 osób, najpewniej także z sąsiednich wsi. Do południa przyszło dziewięć. W komisji siedziało jedenaście osób. Za ten dzień każdy dostał 140 złotych. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
@@ -392,7 +398,7 @@ Pod koniec zimy 2009 roku myśliwy znalazł koło wsi dwa psy złapane w druci
 
 ### Wóz
 
-W 2009 roku do mieszkańca Rozworów, któremu pomagała opieka społeczna, przyjechali chłopcy z ośrodka wychowawczego w Debrznie. Wyremontowali mu dom. Rok później wrócili zrobić porządki i zobaczyli zepsuty wóz. Gospodarz miał konia, ale bez wozu nie mógł pracować. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82453) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
+W 2009 roku do mieszkańca Rozworów, któremu pomagała opieka społeczna, przyjechali chłopcy z ośrodka wychowawczego w Debrznie. Wyremontowali mu dom. Na początku im nie ufał i nie wychodził z domu, gdy przyjeżdżali. Kiedy zobaczył, jak pracują, zaprzyjaźnił się z nimi. „O naszych chłopcach najczęściej mówi się źle, a to przecież nie jest tak, że jak ktoś trafił do ośrodka to jest łobuzem”, powiedziała wychowawczyni. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417) Rok później wrócili zrobić porządki i zobaczyli zepsuty wóz. Gospodarz miał konia, ale bez wozu nie mógł pracować. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82453) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
 Wychowawczyni zapytała jednego z chłopców, czy da radę. „Pani, nie takie rzeczy robiłem”, usłyszała. I naprawili. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
@@ -525,6 +531,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1986** — Sklep w Rozworach uznany za najczystszy wśród wsi gminy Debrzno. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3527)
 
 **12 I 2001** — Reporter w Rozworach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+
+**V 2004** — Burmistrz chce skreślić Rozdoły ze spisu miejscowości. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
 
 **VI 2004** — Do południa głosuje dziewięć osób. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
@@ -882,7 +890,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 59. [Program progimnazjum w Pr. Friedland, 1882](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) · DE  
    Lista składek na pomoc dla uczniów: Neubauer z Rosenfelde, Weise z Prützenwalde. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [S.S. Charlemagne: The 33rd Waffen-Grenadier Division of the S.S. (po angielsku)](https://archive.org/details/s.-s.-charlemagne) · DE  
+60. [S.S. Charlemagne: The 33rd Waffen-Grenadier Division of the S.S. (po angielsku)](https://archive.org/details/s.-s.-charlemagne) · EN  
    S. 30: linia obrony wzdłuż Dobrinki aż po Rosenfelde, luty 1945. — Tekst rozpoznany maszynowo · XII 2026
 
 61. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
@@ -1094,6 +1102,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Berliner Tageblatt, 29 X 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72OURS25HT5DMIPBTMJWFCMPW3GTHH47?issuepage=45) · DE  
    S. 45: wiadomość z Debrzna, Krüger sprzedał majątek „Rosenfelde”. — Odczyt ze skanu · XII 2026
+
+131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 19 I 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) · PL  
+   S. 5: w reportażu z Prusinowa, Rozdoły jako najmniejsza miejscowość gminy Debrzno. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 21 V 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) · PL  
+   S. 3: „Wioski widma”. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VI 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630) · PL  
+   S. 8: „Rozrzuceni wokół Debrzna”, sołectwo Grzymisław z niezamieszkałymi Rozdołami. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417) · PL  
+   S. 6: chłopcy z ośrodka w Debrznie odnawiają mieszkanie w Rozworach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
