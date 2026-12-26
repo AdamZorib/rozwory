@@ -130,9 +130,19 @@ Ogłoszenie z Gdańska w dzienniku urzędowym. [23](https://www.digitale-samml
 
 ### Licytacje
 
-W 1822 roku sąd wystawił na sprzedaż gospodarstwo numer 8. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=658) W 1824 roku ogłosił sprzedaż sołectwa Johanna Gottlieba Müllera, który zbankrutował. Licytować można było w lipcu, sierpniu i wrześniu. [22](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=326) W 1848 roku pod młotek miało pójść gospodarstwo Christiana Gohra i jego żony. [25](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=283)
+W 1822 roku sąd wystawił na sprzedaż gospodarstwo numer 8. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=658) W 1824 roku ogłosił sprzedaż sołectwa Johanna Gottlieba Müllera, który zbankrutował. Licytować można było w lipcu, sierpniu i wrześniu. [22](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=326) Na 4 czerwca tego samego roku wyznaczono licytację gospodarstwa numer 11. Należało do Michaela Bönkego. Miało ponad cztery łany, a wyceniono je na 739 talarów, 21 srebrnych groszy i 8 fenigów. [111](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up) W 1848 roku pod młotek miało pójść gospodarstwo Christiana Gohra i jego żony. [25](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=283)
 
 Mimo to wieś rosła. W 1847 roku miała 255 mieszkańców, w grudniu 1867 roku 447, a cztery lata później 472. [24](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=585) [63](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
+### Po pożarach
+
+W 1847 roku w Rozworach się paliło. Na urzędowej liście odszkodowań są cztery osoby stąd: Christoph Labenz, Erdmann Flatau, Johann Böhnke i George Schmidt. Każdemu spalił się dom. Böhnke stracił też stodołę i dwa budynki dla zwierząt, a Schmidt trzy takie budynki. Razem przyznano im 680 talarów. [112](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4) Spalił się też jakiś budynek należący do całej wsi. Za niego przyznano 25 talarów. [113](https://archive.org/details/pbc.gda.pl.Nr_011_74958/page/n7) Czy był to jeden pożar, nie wiemy.
+
+### Nauczyciel, sołtys i karczmarz
+
+26 marca 1848 roku dziesięciu ludzi z Rozworów podpisało list do berlińskich gazet. Chodziło w nim o nowe prawo wyborcze. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) Co dokładnie napisali, mówi [kronika Prusinowa](https://adamzorib.github.io/prusinowo/).
+
+Podpisali się nauczyciel Bongscho, sołtys Kleist, karczmarz Körnig, ławnicy Bettin i Wenzel oraz gospodarze Schmidt, Templin, Christ, Gohr i Friedrich Semann. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) W drugiej gazecie zamiast „Semann” wydrukowano „Sämrau”. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13) Nauczyciel o nazwisku Bongscho uczył tu jeszcze w 1873 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) W tym samym 1848 roku na licytację miało pójść gospodarstwo Christiana Gohra. [25](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=283) Czy to on podpisał list, nie wiemy.
 
 ### Czternaście dni
 
@@ -384,7 +394,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **23 V 1824** — Sąd ogłasza licytację sołectwa Müllera. [22](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=326)
 
+**4 VI 1824** — Termin licytacji gospodarstwa Michaela Bönkego. [111](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up)
+
 **8 V 1835** — Pułk szuka Martina Bredinga. [23](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=396)
+
+**1847** — Pożary. Domy tracą cztery rodziny. [112](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4)
+
+**26 III 1848** — Dziesięciu mieszkańców podpisuje list o prawie wyborczym. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9)
 
 **1853** — List gończy za Josephem Glatczynskim. [26](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=263)
 
@@ -950,6 +966,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [Głos Pomorza, 9 I 1986, nr 7 (10436)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3527) · PL  
    S. 8: wynik konkursu na najczystszy sklep Gminnej Spółdzielni w Debrznie w 1985 roku. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Berlinische Nachrichten, 3 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) · DE  
+   list z powiatu człuchowskiego z 26 marca 1848 roku w sprawie prawa wyborczego, z podpisami — Odczyt ze skanu · XII 2026
+
+110. [Vossische Zeitung, Berlin, 1 IV 1848](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13) · DE  
+   ten sam list w drugiej berlińskiej gazecie, niektóre nazwiska inaczej — Odczyt ze skanu · XII 2026
+
+111. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 108](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up) · DE  
+   licytacja gospodarstwa nr 11 Michaela Bönkego — Odczyt ze skanu · XII 2026
+
+112. [Amtsblatt der Regierung zu Marienwerder nr 12, 22 III 1848, s. 59](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4) · DE  
+   lista pożarów z 1847 roku i odszkodowań: Labenz, Flatau, Böhnke i Schmidt z Rozworów — Odczyt ze skanu · XII 2026
+
+113. [Amtsblatt der Regierung zu Marienwerder nr 11, 15 III 1848, s. 54](https://archive.org/details/pbc.gda.pl.Nr_011_74958/page/n7) · DE  
+   ta sama lista, ostatni wiersz: gmina Rozwory, jeden budynek, 25 talarów — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
