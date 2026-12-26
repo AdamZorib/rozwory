@@ -218,6 +218,14 @@ Johann Born z Rozworów miał kiedyś własne gospodarstwo. W kwietniu 1895 r
 
 Przysięgli uznali obu za winnych, ale znaleźli okoliczności łagodzące. Born dostał sześć miesięcy więzienia, karczmarz pięć. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
 
+### Zgubiona książeczka
+
+Ferdinand Battige miał w Rozworach mały dom i kawałek ziemi. W kasie w Człuchowie miał 600 marek. Umarł 21 grudnia 1896 roku. Spadek przypadł Ernestine Zick, żonie robotnika, i niezamężnej Wilhelmine Battige. To najpewniej jego córki. Książeczki oszczędnościowej jednak nie było. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LWRY7DHRF7HMUVZBUNAXD7MG7BSUJMJI?issuepage=10)
+
+W marcu 1898 roku sąd ogłosił w berlińskiej gazecie jej numer, 8682. Kto ją miał, powinien był przyjść z nią do 28 września. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LWRY7DHRF7HMUVZBUNAXD7MG7BSUJMJI?issuepage=10) 29 października sąd uznał, że zgubiona książeczka jest nieważna. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHU36S3OFDRMJT6QJXIZ6Z6EGDNTQVMY?issuepage=9) Chodziło o to, żeby kasa mogła wystawić nową. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LWRY7DHRF7HMUVZBUNAXD7MG7BSUJMJI?issuepage=10)
+
+Dwanaście lat później szukano tak książeczki wdowy Wilhelmine Panknin. Miała na niej 2340 marek i 42 fenigi. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WGBEUFPBQR362JPHXFI46BU5BZIBD4QL?issuepage=11)
+
 ### Kolej na papierze
 
 Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Wśród miejscowości, przez które miała iść, gazeta wymieniła też Rozwory. Leżały między Uniechowem a Cierzniami. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Śladu po takich torach nie znaleźliśmy.
@@ -237,6 +245,18 @@ W 1901 roku w sąsiednim [Prusinowie](https://adamzorib.github.io/prusinowo/#
 ### Kto zatrzymuje wodę
 
 W marcu 1901 roku gazeta z Torunia wymieniła prośby, które przyszły do sejmu pruskiego w Berlinie. Jedną wysłał Neumann, właściciel młyna wodnego w Rozworach, po niemiecku „Rosenfelder Mühle”. Wyżej na tej samej rzece stał drugi młyn i jego właściciel spiętrzał wodę. Neumann chciał, żeby mu tego zabroniono. [121](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997) Kto to był i co odpowiedział sejm, nie wiemy.
+
+### Zboże dla szkoły
+
+Gospodarze z Rozworów mieli stary obowiązek. Dawali swojej szkole zboże. W lutym 1902 roku urząd ogłosił, że trwa sprawa o zniesienie tej daniny za spłatą. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5WYS2BH75J2ZXJO35IVWN4R4IV7OFAJT?issuepage=14) Ile zboża dawali i ile zapłacili, nie wiemy.
+
+### Sklep z maszynami
+
+10 października 1907 roku sąd w [Debrznie](https://adamzorib.github.io/debrzno/) wpisał do rejestru firmę Hermanna Voßa z Rozworów. Handlował maszynami. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YRFHWDI3QWIOBAI53SGXNGA56EZVTCLT?issuepage=32) Ogłoszenie nie mówi jakimi. Na wsi były to najpewniej maszyny rolnicze.
+
+![Firma Hermanna Voßa](assets/u_voss1907.webp)
+
+Wpis z 10 października 1907 roku. „Maschinenhandlung” to handel maszynami. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YRFHWDI3QWIOBAI53SGXNGA56EZVTCLT?issuepage=32)
 
 ### „W imię Boże!”
 
@@ -258,7 +278,7 @@ Po polsku: rzadka zdobycz myśliwska. „Steinadler” to orzeł przedni. [92](h
 
 ### Dwa telefony
 
-W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [59](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) Katritzki przyszedł z Chojnic i kupił majątek od Hochbauma w czerwcu 1912 roku. Dał około 160 000 marek za 360 mórg, czyli ponad 90 hektarów. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) Dwa tygodnie wcześniej gazeta pisała, że Hochbaum sprzedał ziemię Garschkemu ze wsi. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) Dlaczego kupił ją ktoś inny, nie wiemy. W czerwcu 1914 roku majątek Katritzkiego miał już nowego właściciela. Kupił go za 170 000 marek Drews z Gniezna, który żył z kapitału. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5) W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [58](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [59](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) Majątki często zmieniały wtedy właścicieli. W październiku 1911 roku gazeta podała, że Krüger sprzedał swój, 1400 mórg, za 300 000 marek. W trzy lata majątek podrożał o 50 000. Komu go sprzedał, gazeta nie podała. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72OURS25HT5DMIPBTMJWFCMPW3GTHH47?issuepage=45) Katritzki przyszedł z Chojnic i kupił majątek od Hochbauma w czerwcu 1912 roku. Dał około 160 000 marek za 360 mórg, czyli ponad 90 hektarów. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) Dwa tygodnie wcześniej gazeta pisała, że Hochbaum sprzedał ziemię Garschkemu ze wsi. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) Dlaczego kupił ją ktoś inny, nie wiemy. W czerwcu 1914 roku majątek Katritzkiego miał już nowego właściciela. Kupił go za 170 000 marek Drews z Gniezna, który żył z kapitału. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5) W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [58](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Jajka z Rozworów
 
@@ -454,7 +474,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 XI 1897** — Johann Born skazany w Chojnicach na sześć miesięcy. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
 
+**29 X 1898** — Sąd unieważnia zgubioną książeczkę Battigego. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHU36S3OFDRMJT6QJXIZ6Z6EGDNTQVMY?issuepage=9)
+
 **III 1901** — Młynarz Neumann skarży się w sejmie na sąsiada. [121](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997)
+
+**II 1902** — Urząd ogłasza, że trwa sprawa o zniesienie daniny w zbożu dla szkoły. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5WYS2BH75J2ZXJO35IVWN4R4IV7OFAJT?issuepage=14)
 
 **19 IX 1908** — Nowy dzwon powstaje w Zehlendorfie pod Berlinem. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11)
 
@@ -1052,6 +1076,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 124. [Berliner Börsen-Zeitung, 14 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10) · DE  
    S. 10: sąd w Pr. Friedland 10 II 1930 odwołuje licytację. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Deutscher Reichsanzeiger, 23 III 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LWRY7DHRF7HMUVZBUNAXD7MG7BSUJMJI?issuepage=10) · DE  
+   S. 10: zgubiona książeczka oszczędnościowa Ferdinanda Battigego z „Rosenfelde”, kasa powiatowa w Człuchowie. — Odczyt ze skanu · XII 2026
+
+126. [Deutscher Reichsanzeiger, 9 XI 1898](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHU36S3OFDRMJT6QJXIZ6Z6EGDNTQVMY?issuepage=9) · DE  
+   S. 9: 29 października sąd w Człuchowie unieważnił książeczkę Battigego. — Odczyt ze skanu · XII 2026
+
+127. [Deutscher Reichsanzeiger, 10 I 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WGBEUFPBQR362JPHXFI46BU5BZIBD4QL?issuepage=11) · DE  
+   S. 11: zgubiona książeczka Wilhelmine Panknin z „Rosenfelde”, kasa powiatowa w Człuchowie. — Odczyt ze skanu · XII 2026
+
+128. [Deutscher Reichsanzeiger, 11 II 1902](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5WYS2BH75J2ZXJO35IVWN4R4IV7OFAJT?issuepage=14) · DE  
+   S. 14: zniesienie daniny w zbożu dla szkoły w „Rosenfelde, Kreis Schlochau”. — Odczyt ze skanu · XII 2026
+
+129. [Deutscher Reichsanzeiger, 14 X 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YRFHWDI3QWIOBAI53SGXNGA56EZVTCLT?issuepage=32) · DE  
+   S. 32: sąd w Debrznie wpisał firmę „Hermann Voß, Maschinenhandlung Rosenfelde”. — Odczyt ze skanu · XII 2026
+
+130. [Berliner Tageblatt, 29 X 1911](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72OURS25HT5DMIPBTMJWFCMPW3GTHH47?issuepage=45) · DE  
+   S. 45: wiadomość z Debrzna, Krüger sprzedał majątek „Rosenfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
