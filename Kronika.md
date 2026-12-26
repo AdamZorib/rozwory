@@ -28,7 +28,7 @@ Gospodarze oddawali z łanu sześć korców żyta, cztery jęczmienia, cztery o
 
 Początek przywileju po łacinie. Wydawca postawił przy dacie znak zapytania. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W odpisie stoi rok 1336. To pomyłka. Dokument wspomina wielkiego mistrza, który rządził dopiero od końca 1345 roku. Wydawca uznał, że wieś dostała przywilej najwcześniej w 1346 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W odpisie stoi rok 1336. To pomyłka. Dokument wspomina wielkiego mistrza, który rządził dopiero od końca 1345 roku. Wydawca uznał, że wieś dostała przywilej najwcześniej w 1346 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 25 stycznia 1366 roku komtur Henryk de Thaba odnowił go. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Tylen i listy
 
@@ -56,11 +56,11 @@ Wieś leżała wtedy w państwie krzyżackim, blisko granicy z Polską. Rabowa
 
 ## 1454–1772 · Katolik, ewangelik i dziurawy dach
 
-### Karczma, która nie szynkowała
+### Trzy karczmy
 
-W 1570 roku Rozwory miały kościół, młyn i trzy karczmy. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up) Dwa lata później podatek zapłaciła tylko jedna. Sołtys przysiągł, że w pozostałych nigdy nie sprzedawano piwa. [10](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573) Urzędnik zapisał to i nie skomentował.
+W 1570 roku Rozwory miały kościół, młyn i trzy karczmy. [9](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up) Dwa lata później podatek zapłaciła tylko jedna. Sołtys przysiągł, że w pozostałych nigdy nie sprzedawano piwa. [10](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
 
-### Do Królewca po papier
+### Golnikowie i młyn na granicy
 
 W 1588 roku Hans i Matthias Golnikowie poprosili o odpis starego przywileju wsi. Znaleziono go w Królewcu, w dawnych księgach krzyżackiej kancelarii. Tego samego dnia odpis dostał tam też Christoff Golnick, młynarz ze [Strzeczony](https://adamzorib.github.io/strzeczona/). [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -72,21 +72,13 @@ Młyn miał dwóch panów. Stał na granicy, więc połowa zysku szła do zamku 
 
 W 1652 albo 1653 roku przyjechał ksiądz wizytator. Zobaczył kościół świętej Elżbiety pod słomą. Dach przeciekał. Pieniędzy kościoła pilnowali dwaj ludzie. Obaj nazywali się Hertmanus Golnik. Jeden był katolikiem, drugi ewangelikiem. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
-### Pięciu z dwudziestu
+### Wieś po wojnie ze Szwedami
 
-Po wojnie ze Szwedami zostało tu pięciu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) i sześciu półgburków. Wcześniej gburów było dwudziestu. „Kowal bywał, teraz kuźnia pusto stoi”. Trzej biedniejsi mieszkańcy musieli chodzić z zamkowymi listami, tym razem pieszo. Mieszkał tu też zdun. Naprawiał piece na zamku i w folwarkach, więc nie płacił czynszu. Dwie karczmy sprzedawały pańskie piwo. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Po wojnie ze Szwedami zostało tu pięciu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) i sześciu półgburków. Wcześniej gburów było dwudziestu. „Kowal bywał, teraz kuźnia pusto stoi”. Trzej biedniejsi mieszkańcy musieli pieszo nosić zamkowe listy. Mieszkał tu też zdun. Naprawiał piece na zamku i w folwarkach, więc nie płacił czynszu. Dwie karczmy sprzedawały pańskie piwo. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) W 1690 roku sołtysem był Michael Neumann. [15](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=169)
 
 ![„Kuźnia pusto stoi”](assets/wies1664.webp)
 
 Wieś w spisie dóbr królewskich po wojnie ze Szwedami. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
-
-### Spór o granicę
-
-W 1690 roku sołtysem był Michael Neumann. [15](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=169) W pierwszej połowie XVIII wieku miasto Debrzno długo kłóciło się o granicę z Rozworami i ze Strzeczoną. W miejskim archiwum zostały po tym 22 pisma. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=13)
-
-W 1721 roku trzej starzy mieszczanie, najstarszy miał 86 lat, przysięgli, że granica zawsze biegła tak samo. Rozwory się zgodziły. Poprosiły tylko o drogę do małego stawu, żeby poić bydło. Miasto pozwoliło, ale drogę kazało zrobić na polu wsi. [66](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
-
-Pięć lat później miasto odmówiło wsi pastwiska. „Miasteczko żyje tylko z roli i bydła”, tłumaczyło. We wrześniu 1745 roku ludzie z Rozworów, z namowy sołtysa Raddatza, pobili miejskiego strażnika Redlina. Chciał zająć ich bydło, bo pasło się na miejskiej ziemi. [66](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
 
 ### Nie ma domu ani stodoły
 
@@ -98,7 +90,15 @@ Miał trzy lata, żeby za własne pieniądze postawić dom, stajnię i stodoł�
 
 Umowa z Martinem Bättinem w druku z 1935 roku. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-### Kiełbasa i chleb
+### Spór z miastem o granicę
+
+W pierwszej połowie XVIII wieku miasto Debrzno długo kłóciło się o granicę z Rozworami i ze Strzeczoną. W miejskim archiwum zostały po tym 22 pisma. [17](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=13)
+
+W 1721 roku trzej starzy mieszczanie, najstarszy miał 86 lat, przysięgli, że granica zawsze biegła tak samo. Rozwory się zgodziły. Poprosiły tylko o drogę do małego stawu, żeby poić bydło. Miasto pozwoliło, ale drogę kazało zrobić na polu wsi. [66](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+
+Pięć lat później miasto odmówiło wsi pastwiska. „Miasteczko żyje tylko z roli i bydła”, tłumaczyło. We wrześniu 1745 roku ludzie z Rozworów, z namowy sołtysa Raddatza, pobili miejskiego strażnika Redlina. Chciał zająć ich bydło, bo pasło się na miejskiej ziemi. [66](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+
+### Kolęda i kościół, którego już nie ma
 
 Na kolędę każdy gospodarz dawał księdzu kiełbasę i bochenek chleba. Na Wielkanoc grosz. Pod koniec XVII wieku co trzecią niedzielę było samo kazanie, po niemiecku, dla ewangelików. [3](http://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/752) Kościół stał jeszcze w 1766 roku. W 1858 roku już go nie było. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) [27](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386)
 
@@ -118,6 +118,12 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=36) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
+### Licytacje
+
+W 1822 roku sąd wystawił na sprzedaż gospodarstwo numer 8. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=658) W 1824 roku ogłosił sprzedaż sołectwa Johanna Gottlieba Müllera, który zbankrutował. Licytować można było w lipcu, sierpniu i wrześniu. [22](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=326) Na 4 czerwca tego samego roku wyznaczono licytację gospodarstwa numer 11. Należało do Michaela Bönkego. Miało ponad cztery łany, a wyceniono je na 739 talarów, 21 srebrnych groszy i 8 fenigów. [111](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up) W 1848 roku pod młotek miało pójść gospodarstwo Christiana Gohra i jego żony. [25](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=283)
+
+Mimo to wieś rosła. W 1847 roku miała 255 mieszkańców, w grudniu 1867 roku 447, a cztery lata później 472. [24](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=585) [63](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
+
 ### Kto widział Bredinga?
 
 8 maja 1835 roku pułk w Gdańsku ogłosił, że szuka podoficera Martina Bredinga. Osiemnaście lat wcześniej zwolnił go do domu, do Rozworów. Teraz przyszła jego kolej na Żelazny Krzyż. Order można było odziedziczyć po zmarłym koledze. [23](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=396)
@@ -128,12 +134,6 @@ Nikt nie wiedział, gdzie Breding mieszka. Dostał trzy miesiące, żeby się zg
 
 Ogłoszenie z Gdańska w dzienniku urzędowym. [23](https://www.digitale-sammlungen.de/de/view/bsb10014907?page=396)
 
-### Licytacje
-
-W 1822 roku sąd wystawił na sprzedaż gospodarstwo numer 8. [20](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=658) W 1824 roku ogłosił sprzedaż sołectwa Johanna Gottlieba Müllera, który zbankrutował. Licytować można było w lipcu, sierpniu i wrześniu. [22](https://www.digitale-sammlungen.de/de/view/bsb10014898?page=326) Na 4 czerwca tego samego roku wyznaczono licytację gospodarstwa numer 11. Należało do Michaela Bönkego. Miało ponad cztery łany, a wyceniono je na 739 talarów, 21 srebrnych groszy i 8 fenigów. [111](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n181/mode/1up) W 1848 roku pod młotek miało pójść gospodarstwo Christiana Gohra i jego żony. [25](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=283)
-
-Mimo to wieś rosła. W 1847 roku miała 255 mieszkańców, w grudniu 1867 roku 447, a cztery lata później 472. [24](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=585) [63](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=500)
-
 ### Po pożarach
 
 W 1847 roku w Rozworach się paliło. Na urzędowej liście odszkodowań są cztery osoby stąd: Christoph Labenz, Erdmann Flatau, Johann Böhnke i George Schmidt. Każdemu spalił się dom. Böhnke stracił też stodołę i dwa budynki dla zwierząt, a Schmidt trzy takie budynki. Razem przyznano im 680 talarów. [112](https://archive.org/details/pbc.gda.pl.Nr_012_74959/page/n4) Spalił się też jakiś budynek należący do całej wsi. Za niego przyznano 25 talarów. [113](https://archive.org/details/pbc.gda.pl.Nr_011_74958/page/n7) Czy był to jeden pożar, nie wiemy.
@@ -142,9 +142,9 @@ W 1847 roku w Rozworach się paliło. Na urzędowej liście odszkodowań są 
 
 26 marca 1848 roku dziesięciu ludzi z Rozworów podpisało list do berlińskich gazet. Chodziło w nim o nowe prawo wyborcze. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) Co dokładnie napisali, mówi [kronika Prusinowa](https://adamzorib.github.io/prusinowo/).
 
-Podpisali się nauczyciel Bongscho, sołtys Kleist, karczmarz Körnig, ławnicy Bettin i Wenzel oraz gospodarze Schmidt, Templin, Christ, Gohr i Friedrich Semann. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) W drugiej gazecie zamiast „Semann” wydrukowano „Sämrau”. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13) Nauczyciel o nazwisku Bongscho uczył tu jeszcze w 1873 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) W tym samym 1848 roku na licytację miało pójść gospodarstwo Christiana Gohra. [25](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=283) Czy to on podpisał list, nie wiemy.
+Podpisali się nauczyciel Bongscho, sołtys Kleist, karczmarz Körnig, ławnicy Bettin i Wenzel oraz gospodarze Schmidt, Templin, Christ, Gohr i Friedrich Semann. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6PZ7I5SUZCMBPQM6BPOJT25SQZ7GLIDU?issuepage=9) W drugiej gazecie zamiast „Semann” wydrukowano „Sämrau”. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BD3QKCI32BA2X6EOOB5TAPP23NKAHVDS?issuepage=13) Nauczyciel o nazwisku Bongscho uczył tu jeszcze w 1873 roku. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) Czy podpisany Gohr to Christian Gohr, którego gospodarstwo miało w tym samym roku pójść na licytację, nie wiemy.
 
-### Czternaście dni
+### List gończy za parobkiem
 
 Parobek Joseph Glatczynski służył wcześniej w Rozworach. W styczniu 1852 roku skazano go na czternaście dni aresztu za wybryk na ulicy. Nie poszedł odsiedzieć kary. Ukrywał się w powiatach złotowskim i szczecineckim. W 1853 roku szukano go listem gończym. [26](https://www.digitale-sammlungen.de/de/view/bsb10795762?page=263)
 
@@ -158,7 +158,7 @@ W 1861 roku właściciel majątku Wittmann z Rozworów został wybrany na roz
 
 W lipcu 1873 roku nauczyciel Bongscho z Rozworów napisał list do sprzedawcy kropli. Pochwalił się, kogo nimi leczył. Oboje chorzy byli z Uniechowa. Stolarzowa Maria Ziegenhagen miała ataki padaczki. Gospodarz Andreas Flotau zaczął się dusić. Wystraszona rodzina posłała wóz po lekarza. „Kiedy przyjechał, atak dawno minął i nie miał już czego zapisywać”. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
 
-List znamy z broszury reklamowej tych kropli. Nie jest dowodem, że działały. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263) Kilkanaście lat później uczył tu już Ludwig Neumann. Miał w klasie 88 dzieci. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Już w roku szkolnym 1882/83 jego syn zaczął naukę w progimnazjum w Debrznie. Razem z nim przyjęto dwóch innych chłopców z Rozworów, Neubauera i Templina. [81](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14)
+List znamy z broszury reklamowej tych kropli. Nie jest dowodem, że działały. [29](https://www.digitale-sammlungen.de/de/view/bsb11320261?page=263)
 
 ![List nauczyciela](assets/bongscho1873.webp)
 
@@ -168,7 +168,13 @@ Strona z broszury, którą wydał sprzedawca kropli. [29](https://www.digitale-
 
 W 1881 roku sąd szukał spadkobierców Rosy, Michaela i Carla Wilhelma Ladwigów. Na gospodarstwie numer 1 od 1810 roku był zapisany ich spadek, 1020 [talarów](https://adamzorib.github.io/czarne/slownik.html#talar). [30](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=320)
 
-### Dół na kartofle
+### Uczniowie w Debrznie i nauczyciel Neumann
+
+W 1882 roku gospodarz Neubauer z Rozworów co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [59](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W roku szkolnym 1882/83 do progimnazjum w Debrznie przyjęto trzech chłopców z Rozworów: Neubauera, Templina i syna nauczyciela Ludwiga Neumanna. [81](https://archive.org/details/kpbc.umk.pl.1758_Preusich_Friedland_programm_des_1883001_242941/page/n14)
+
+Neumann uczył w Rozworach po Bongscho. Miał w klasie 88 dzieci. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+### Śmierć wdowy Gohr
 
 Wiosną 1888 roku na polach Rozworów, w dole na kartofle, znaleziono ciało wdowy Gohr z Cierzni. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157) Zabił ją zięć. Jak to wyszło na jaw, opowiada [kronika Cierzni](https://adamzorib.github.io/cierznie/#gohr).
 
@@ -210,7 +216,7 @@ Wiadomość z Rozworów w gazecie z Elbląga, 16 maja 1897 roku. [77](https:
 
 Podobno widziano je w Podgajach, w Jastrowiu i w [Lędyczku](https://adamzorib.github.io/ledyczek/). Na początku października dalej ich szukano. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762/page/n4) Późniejszej wiadomości nie znaleźliśmy.
 
-### Sześć miesięcy
+### Proces Johanna Borna
 
 Johann Born z Rozworów miał kiedyś własne gospodarstwo. W kwietniu 1895 roku ogłosił, że nie ma z czego spłacić długów. Majątku było tak mało, że sąd nawet nie zaczął postępowania. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
 
@@ -228,7 +234,7 @@ Dwanaście lat później szukano tak książeczki wdowy Wilhelmine Panknin. Mia�
 
 ### Kolej na papierze
 
-Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Wśród miejscowości, przez które miała iść, gazeta wymieniła też Rozwory. Leżały między Uniechowem a Cierzniami. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Śladu po takich torach nie znaleźliśmy.
+Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Wśród miejscowości, przez które miała iść, gazeta wymieniła też Rozwory, na liście między Uniechowem a Cierzniami. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Śladu po takich torach nie znaleźliśmy.
 
 ### Bóbr
 
@@ -258,13 +264,13 @@ Gospodarze z Rozworów mieli stary obowiązek. Dawali swojej szkole zboże. W 
 
 Wpis z 10 października 1907 roku. „Maschinenhandlung” to handel maszynami. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YRFHWDI3QWIOBAI53SGXNGA56EZVTCLT?issuepage=32)
 
-### „W imię Boże!”
+### Nowy dzwon
 
 Dzwon dla Rozworów odlano pod Berlinem, w Zehlendorfie. Było to w sobotę 19 września 1908 roku. Stary dzwon z tutejszej kaplicy, z 1776 roku, przetopiono. Nowy ważył około stu kilogramów i dawał dźwięk F. Tego samego wieczoru powstały dzwony dla dwóch wsi w Brandenburgii. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11)
 
 Popatrzeć przyszło dużo ludzi, także uczniowie z Berlina. Właściciel odlewni niedawno zmarł. Dwadzieścia minut po siódmej jego młody syn Erich zdjął czapkę i powiedział: „W imię Boże!”. Potem przebił otwór w piecu i rozpalony metal popłynął do form. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11) Co się później stało z dzwonem, nie wiemy.
 
-### Dziesięć minut na odpowiedź
+### Wittmann na zebraniu chłopów
 
 Na początku grudnia 1910 roku w [Człuchowie](https://adamzorib.github.io/czluchow/#bauernbund1910) zwołał zebranie Bauernbund, związek chłopów. Przeciwników przyszło dużo więcej niż zwolenników. Każdy mógł mówić najwyżej dziesięć minut. Jednym z tych, którzy ostro sprzeciwili się mówcy, był Wittmann z Rozworów. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) Opisała to gazeta, która sama była przeciw temu związkowi.
 
@@ -276,11 +282,19 @@ We wrześniu 1912 roku P., właściciel majątku w Rozworach, zastrzelił duż
 
 Po polsku: rzadka zdobycz myśliwska. „Steinadler” to orzeł przedni. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_221_166719/page/n5)
 
-### Dwa telefony
+### Majątki zmieniają właścicieli
 
-W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [59](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) Majątki często zmieniały wtedy właścicieli. W październiku 1911 roku gazeta podała, że Krüger sprzedał swój, 1400 mórg, za 300 000 marek. W trzy lata majątek podrożał o 50 000. Komu go sprzedał, gazeta nie podała. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72OURS25HT5DMIPBTMJWFCMPW3GTHH47?issuepage=45) Katritzki przyszedł z Chojnic i kupił majątek od Hochbauma w czerwcu 1912 roku. Dał około 160 000 marek za 360 mórg, czyli ponad 90 hektarów. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) Dwa tygodnie wcześniej gazeta pisała, że Hochbaum sprzedał ziemię Garschkemu ze wsi. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) Dlaczego kupił ją ktoś inny, nie wiemy. W czerwcu 1914 roku majątek Katritzkiego miał już nowego właściciela. Kupił go za 170 000 marek Drews z Gniezna, który żył z kapitału. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5) W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [58](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Majątki w Rozworach często zmieniały właścicieli. W październiku 1911 roku gazeta podała, że Krüger sprzedał swój, 1400 mórg, za 300 000 marek. W trzy lata majątek podrożał o 50 000. Komu go sprzedał, gazeta nie podała. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/72OURS25HT5DMIPBTMJWFCMPW3GTHH47?issuepage=45)
 
-### Jajka z Rozworów
+Na początku czerwca 1912 roku gazeta pisała, że Hochbaum sprzedał ziemię Garschkemu ze wsi. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) Dwa tygodnie później podała, że majątek Hochbauma kupił Katritzki z Chojnic. Dał około 160 000 marek za 360 mórg, czyli ponad 90 hektarów. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) Dlaczego kupił go ktoś inny, nie wiemy. W czerwcu 1914 roku majątek Katritzkiego miał już nowego właściciela. Kupił go za 170 000 marek Drews z Gniezna, który żył z kapitału. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5)
+
+W spisie telefonów z 1914 roku są dwaj właściciele majątków z Rozworów, Katritzki i Lambrecht. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
+
+### Dwie pocztówki z Rosenfelde
+
+W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [58](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Mogą pokazywać inną wieś. Miejscowości o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Jajka, koniczyna i uczeń
 
 W lutym 1914 roku dwór w Rozworach ogłosił w berlińskiej gazecie, że wysyła świeże jajka. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NPMRKG6T4K2W6KAFZYK2ASJGCGPMFSXX?issuepage=12) W marcu 1916 roku, w środku wojny, kopa kosztowała u niego 12 marek. Kopa to sześćdziesiąt sztuk, więc jedno jajko wychodziło po 20 fenigów. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANNARRCVNF4Z2OLDDMVUQGOBSZ6PZ2BC?issuepage=4) W grudniu dwór sprzedawał też bite kaczki, funt za 4 marki albo 4,50. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HD5OSRFMXHC6L35WVEOKO2REY6NPNNND?issuepage=4)
 
@@ -294,9 +308,11 @@ W wojnę brakowało też nawozów. W marcu 1917 roku Lambrecht, właściciel 
 
 W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 87 wpisów z miejscem Rosenfelde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Rotenfelde. To 68 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 18 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [95](https://doi.org/10.5281/zenodo.18330751)
 
-Oto te nazwiska. Na listach z 1914 roku: August Linsa, Ernst Borgenhagen. Z 1915 roku: Emil Redmann, Helmut Barke, Gustav Redmann, Gustav Beltz, Albert Roß. Z 1916 roku: Otto Nöske, Albert Schill, Eduard Binkowski, Albert Krause. Z 1917 roku: Ernst Pöplau, Johann Matz. Z 1918 roku: Emil Roß, Johann Semrau, Karl Fenske, Karl Borkenhagen. Z 1919 roku: Bruno Arndt. Przy nazwiskach Albert Roß i Helmut Barke (także: Bahrke) późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [95](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej. August Linsa to najpewniej August Linse, o którym piszemy przy pomniku. [78](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774)
+Oto te nazwiska. Na listach z 1914 roku: August Linsa, Ernst Borgenhagen. Z 1915 roku: Emil Redmann, Helmut Barke, Gustav Redmann, Gustav Beltz, Albert Roß. Z 1916 roku: Otto Nöske, Albert Schill, Eduard Binkowski, Albert Krause. Z 1917 roku: Ernst Pöplau, Johann Matz. Z 1918 roku: Emil Roß, Johann Semrau, Karl Fenske, Karl Borkenhagen. Z 1919 roku: Bruno Arndt. Przy nazwiskach Albert Roß i Helmut Barke (także: Bahrke) późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [95](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Gustav Wruck jest na listach rannych cztery razy, raz w 1916 i trzy razy w 1918 roku. To najpewniej wciąż ten sam człowiek. Nazwisko Born nosi na listach osiem osób. [95](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
+August Linsa z tej listy to najpewniej August Linse. Służył w batalionie strzelców z Chełmna. Zginął na początku wojny. 17 września 1914 roku jego nazwisko było w gazecie na liście strat. [78](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774) Richard Kopp, syn gospodarza Theodora Koppa, dostał Żelazny Krzyż drugiej klasy. Gazeta napisała o tym w marcu 1916 roku. [79](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_069_169661)
 
 ### Nauczyciel Zimmermann
 
@@ -308,7 +324,11 @@ W czerwcu na liście strat pojawił się zabity Eugen Zimmermann z 21. rezerwo
 
 ### Osiemdziesięcioro dzieci
 
-W 1925 roku wieś miała 515 mieszkańców, najwięcej ze wszystkich spisów, które znamy. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Dwa lata później do szkoły chodziło 80 dzieci. Uczyło je dwóch nauczycieli. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W 1928 roku gospodarz Johannes Drews kandydował do niemieckiego parlamentu. Był drugi na liście swojej partii. [39](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=207) Posłem nie został. W spisie wybranych jego nazwiska nie ma. [73](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=311) Czy był krewnym Drewsa, który w 1914 roku kupił tu majątek, nie wiemy.
+W 1925 roku wieś miała 515 mieszkańców, najwięcej ze wszystkich spisów, które znamy. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Dwa lata później do szkoły chodziło 80 dzieci. Uczyło je dwóch nauczycieli. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up)
+
+### Kandydat Johannes Drews
+
+W 1928 roku gospodarz Johannes Drews kandydował do niemieckiego parlamentu. Był drugi na liście swojej partii. [39](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=207) Posłem nie został. W spisie wybranych jego nazwiska nie ma. [73](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=311) Czy był krewnym Drewsa, który w 1914 roku kupił tu majątek, nie wiemy.
 
 ![Skrzyżowanie i jezioro](assets/mapa1935.webp)
 
@@ -326,13 +346,11 @@ Pod koniec 1931 roku Lina Bredemeyer, żona karczmarza z Rozworów, miała dł
 
 We wsi zachował się pomnik mieszkańców, którzy zginęli w pierwszej wojnie światowej. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Tak podaje atlas dawnych cmentarzy. Wikipedia pisze co innego: że pomnika już nie ma, a w 2012 roku odkopano z niego tablicę. [100](https://pl.wikipedia.org/wiki/Rozwory_(wojew%C3%B3dztwo_pomorskie)) Kto ma rację, nie wiemy.
 
-O dwóch innych żołnierzach ze wsi też wiemy trochę więcej. August Linse służył w batalionie strzelców z Chełmna. Zginął na początku wojny. 17 września 1914 roku jego nazwisko było w gazecie na liście strat. [78](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774) Richard Kopp, syn gospodarza Theodora Koppa, dostał Żelazny Krzyż drugiej klasy. Gazeta napisała o tym w marcu 1916 roku. [79](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_I_069_169661)
+### Roman Skwiercz na robotach przymusowych
 
-### Szesnastoletni Roman
+W 1941 roku do pracy w niemieckim majątku w tej okolicy wywieziono szesnastoletniego Romana Skwiercza. Nikt go nie pytał o zgodę. Po wojnie został, wziął gospodarstwo i przez wiele lat był sołtysem. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
-W 1941 roku do pracy w niemieckim majątku w tej okolicy wywieziono szesnastoletniego Romana Skwiercza. Nikt go nie pytał o zgodę. Po wojnie został i wziął gospodarstwo. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) Jeszcze o nim opowiemy.
-
-### Luty 1945
+### Front nad Debrzynką
 
 W lutym 1945 roku rzeka była linią obrony. Od Lędyczka aż po Rozwory pilnowali jej łotewscy żołnierze w niemieckiej służbie. [60](https://archive.org/details/s.-s.-charlemagne) 24 lutego wieś zajęły wojska radzieckie. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Jak wyglądał ten dzień, nie wiemy.
 
@@ -344,7 +362,7 @@ We wrześniu 1947 roku w Rozworach mieszkało 46 rodzin polskich i 8 ukraińs
 
 W 1954 roku Rozwory znalazły się w gromadzie [Cierznie](https://adamzorib.github.io/cierznie/), razem z [Prusinowem](https://adamzorib.github.io/prusinowo/). [44](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W 1961 roku gromadę zniesiono i obie wsie trafiły do [Debrzna](https://adamzorib.github.io/debrzno/). [45](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
 
-### Światło
+### Kurs przy lampach naftowych i światło
 
 Jesienią 1951 roku otwarto szkołę, a wieczorami uczyli się w niej dorośli. Około 35 osób. Sołtys spisał wszystkich między 14 a 60 rokiem życia, którzy nie umieli czytać. Siedzieli przy lampach naftowych. Instalacja była gotowa od dwóch lat. „Brakło tylko transformatora”. [43](https://doi.org/10.18778/1506-6541.13.14)
 
@@ -352,19 +370,27 @@ Nauczyciel napisał o tym do gazety. Po miesiącu przyjechała komisja. „W p
 
 Na kurs chodził młody rolnik, którego żona skończyła cztery klasy. On wstydził się swojego podpisu. „To pan mi otworzył okno na świat”, powiedział potem nauczycielowi. Na dyktandzie jedni pisali „hlep”, inni „chlip”. Na egzaminie pisali podanie o umorzenie podatku i liczyli, ile dostaną za trzy tuczniki. [43](https://doi.org/10.18778/1506-6541.13.14)
 
-### Jedenaście funkcji
+### Sołtys Roman Skwiercz
 
 W 1969 roku Roman Skwiercz był sołtysem od piętnastu lat. Miał 15 hektarów, pięcioro dzieci i jedenaście społecznych funkcji. „Sąsiedzi nalegają i jak jeden głosują na mnie”, tłumaczył. Żona wypominała mu te jedenaście funkcji. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
-Namówił wieś, żeby zbudowała świetlicę. Urzędnicy uważali, że czterdziestu zagrodom wystarczy szkoła z czterema klasami. Rozwory chciały ośmiu. Na nową szkołę mieszkańcy zwieźli 35 tysięcy cegieł z rozbiórki i wykopali fundamenty. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) W 1972 roku zaplanowano jeszcze nowy sklep. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71941) W konkursie gminnej spółdzielni z Debrzna na najczystszy sklep w 1985 roku Rozwory były pierwsze wśród wsi gminy, przed Cierzniami i Strzeczoną. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3527)
+Namówił wieś, żeby zbudowała świetlicę. Urzędnicy uważali, że czterdziestu zagrodom wystarczy szkoła z czterema klasami. Rozwory chciały ośmiu. Na nową szkołę mieszkańcy zwieźli 35 tysięcy cegieł z rozbiórki i wykopali fundamenty. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
+
+### Prąd, sklep i droga
 
 W lutym 1972 roku zakład energetyczny ogłosił, że od 1 marca zamyka posterunek w Debrznie. Awarie prądu z Rozworów miał odtąd przyjmować posterunek w [Czarnem](https://adamzorib.github.io/czarne/), czynny od siódmej do piętnastej. Potem trzeba było dzwonić do [Człuchowa](https://adamzorib.github.io/czluchow/). [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71514)
 
+W tym samym roku zaplanowano nowy sklep. [47](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71941) W 1984 roku zbudowano drogę z Rozworów do ośrodka zdrowia w [Cierzniach](https://adamzorib.github.io/cierznie/). [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3339) W konkursie gminnej spółdzielni z Debrzna na najczystszy sklep w 1985 roku Rozwory były pierwsze wśród wsi gminy, przed Cierzniami i Strzeczoną. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3527)
+
 ### Ziemniaki i ostatni gospodarze
 
-W 1984 roku Roman Skwiercz zebrał z hektara ponad 300 kwintali ziemniaków, dwa razy więcej niż przeciętnie w województwie. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3391) W 2001 roku największe gospodarstwo we wsi, około 200 hektarów, też należało do Romana Skwiercza. Syn sołtysa nosił to samo imię, więc nie wiemy, o którym pisała gazeta. Oprócz niego zostało trzech gospodarzy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625) Szkołę zamknięto w 1998 roku. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Pięć lat później planowano w niej mieszkania. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542)
+W 1984 roku Roman Skwiercz zebrał z hektara ponad 300 kwintali ziemniaków, dwa razy więcej niż przeciętnie w województwie. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3391) W 2001 roku największe gospodarstwo we wsi, około 200 hektarów, też należało do Romana Skwiercza. Syn sołtysa nosił to samo imię, więc nie wiemy, o którym pisała gazeta. Oprócz niego zostało trzech gospodarzy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
-### Wesele na sto osób
+### Koniec szkoły
+
+Szkołę zamknięto w 1998 roku. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Pięć lat później planowano w niej mieszkania. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74542)
+
+### Świetlica
 
 W 2001 roku mieszkańcy byli najbardziej dumni ze świetlicy. „Można w niej urządzić wesele na 100–120 osób”, mówił sołtys Tadeusz Żebryk. Jeden z mieszkańców powiedział co innego: „Życie na wsi wymiera”. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
@@ -392,17 +418,17 @@ Chodziło o sprawy, dla których trzeba by jechać do miasta: o pismo do zawie
 
 Zimą 2007 roku dzieci i młodzież grały w Debrznie w halowej lidze piłki nożnej. Rozwory miały drużynę chłopców, FC Albatros. Dziewczęta grały w Kosiarach, razem z koleżankami z [Uniechowa](https://adamzorib.github.io/uniechow/). [97](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82037) Pod koniec roku zmierzyły się świetlice dla dzieci z siedmiu miejscowości. Chłopcy z Rozworów zajęli trzecie miejsce, a ich bramkarza uznano za najlepszego w turnieju. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
-### Dwa psy
+### Pułapki na zwierzęta
 
 Pod koniec zimy 2009 roku myśliwy znalazł koło wsi dwa psy złapane w druciane pętle. Jeden jeszcze żył i wrócił do właściciela. Pętle stały w krzakach niedaleko jego domu. W pierwszy dzień wiosny myśliwi przeszukali okolicę i zebrali piętnaście takich pułapek. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82347)
 
-### Wóz
+### Chłopcy z ośrodka naprawiają wóz
 
 W 2009 roku do mieszkańca Rozworów, któremu pomagała opieka społeczna, przyjechali chłopcy z ośrodka wychowawczego w Debrznie. Wyremontowali mu dom. Na początku im nie ufał i nie wychodził z domu, gdy przyjeżdżali. Kiedy zobaczył, jak pracują, zaprzyjaźnił się z nimi. „O naszych chłopcach najczęściej mówi się źle, a to przecież nie jest tak, że jak ktoś trafił do ośrodka to jest łobuzem”, powiedziała wychowawczyni. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417) Rok później wrócili zrobić porządki i zobaczyli zepsuty wóz. Gospodarz miał konia, ale bez wozu nie mógł pracować. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82453) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
 Wychowawczyni zapytała jednego z chłopców, czy da radę. „Pani, nie takie rzeczy robiłem”, usłyszała. I naprawili. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82635)
 
-### „Rozstajemy się w zgodzie”
+### Główna ma własne sołectwo
 
 Jesienią 2010 roku mieszkańcy sąsiedniej Głównej postanowili mieć własne sołectwo. Do tej pory należeli do Rozworów. „Rozstajemy się w zgodzie”, powiedziała sołtys Rozworów Irena Kaszubowska. W jej sołectwie zostały dwie wsie: Rozwory i Pędziszewo. [76](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82649)
 
@@ -412,7 +438,7 @@ Pod koniec 2009 roku gmina zapowiadała jedenaście placów zabaw. Jeden miał 
 
 ### Dziś
 
-Młyn nad rzeką ktoś wysadził. W 2004 roku burmistrz Debrzna szukał w okolicy skarbów z wykrywaczem metalu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) Na starym cmentarzu rosną drzewa, a pod nimi bluszcz i barwinek. Tak opisano go w 1992 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Do kościoła jeździ się do Prusinowa. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568) Droga dalej prowadzi przez skrzyżowanie w środku wsi, tak jak na mapie z 1935 roku. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Młyn nad rzeką ktoś wysadził. W 2004 roku burmistrz Debrzna szukał w okolicy skarbów z wykrywaczem metalu. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) Na starym cmentarzu rosną drzewa, a pod nimi bluszcz i barwinek. Tak opisano go w 1992 roku. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) W 2001 roku do kościoła jeżdżono do [Prusinowa](https://adamzorib.github.io/prusinowo/). [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
 ## Kalendarium
 
@@ -438,9 +464,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1664** — Z dwudziestu gburów zostało pięciu. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-**1690** — Sołtysem jest Michael Neumann. [15](https://www.digitale-sammlungen.de/de/view/bsb00096834?page=169)
-
 **27 IV 1713** — Martin Bättin bierze pusty dwór. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1721** — Trzej starzy mieszczanie przysięgają, którędy biegnie granica z miastem. [66](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
+
+**IX 1745** — Ludzie z Rozworów biją miejskiego strażnika. [66](https://www.digitale-sammlungen.de/de/view/bsb11499112?page=14)
 
 **1773** — Dwa domy katolickie, reszta luterańska. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
@@ -464,9 +492,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1881** — Sąd szuka spadkobierców Ladwigów. [30](https://www.digitale-sammlungen.de/de/view/bsb11575907?page=320)
 
-**1888** — Na polach Rozworów znaleziono ciało wdowy Gohr. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157)
+**14 XI 1883** — Powstaje wspólna kasa pożyczkowa Rozworów, Prusinowa i Cierzni. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14)
 
-**III 1891** — Daniel Bettin sprzedaje dom z bali. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6YG2MSAHBI6P7B33VKBX2SDJTECJACX?issuepage=8)
+**1888** — Na polach Rozworów znaleziono ciało wdowy Gohr. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157)
 
 **X 1893** — Naczelnik Wittmann zostaje urzędnikiem stanu cywilnego. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n4)
 
@@ -488,13 +516,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **19 IX 1908** — Nowy dzwon powstaje w Zehlendorfie pod Berlinem. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11)
 
-**XII 1910** — Wittmann przemawia na zebraniu w Człuchowie. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9)
-
 **VI 1912** — Katritzki z Chojnic kupuje majątek. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1)
-
-**IX 1912** — Właściciel majątku strzela do orła. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_221_166719/page/n5)
-
-**II 1914** — Dwór ogłasza w Berlinie sprzedaż świeżych jajek. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NPMRKG6T4K2W6KAFZYK2ASJGCGPMFSXX?issuepage=12)
 
 **VI 1914** — Majątek Katritzkiego kupuje Drews z Gniezna. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5)
 
@@ -504,41 +526,37 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1915** — Nauczyciel Eugen Zimmermann na liście poległych. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_024_168897/page/n2)
 
-**III 1917** — Lambrecht chce zamienić nasiona koniczyny na nawóz. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDMFNDT5VO7FJKB25VA4EXX7U6UCKU7H?issuepage=8)
-
 **1925** — 515 mieszkańców, najwięcej w spisach. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
 **1928** — Johannes Drews na liście wyborczej. [39](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=207)
 
-**10 II 1930** — Sąd odwołuje licytację ziemi w Rozworach. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10)
-
 **30 XII 1931** — Sąd zatwierdza układ Liny Bredemeyer z wierzycielami. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZDOZCQWKPSQGMSMF7Z7F4BRN2QBQMVK?issuepage=16)
+
+**1941** — Szesnastoletni Roman Skwiercz wywieziony na roboty przymusowe. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
 **24 II 1945** — Wieś zajmują wojska radzieckie. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **14 IX 1947** — 46 rodzin polskich i 8 ukraińskich. [42](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
+**jesień 1951** — Otwarto szkołę. Wieczorami uczą się w niej dorośli. [43](https://doi.org/10.18778/1506-6541.13.14)
+
 **XII 1951** — W Rozworach zapala się światło. [43](https://doi.org/10.18778/1506-6541.13.14)
 
 **1954** — Rozwory w gromadzie Cierznie. [44](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754)
 
-**22 VII 1969** — Planowane otwarcie nowego pawilonu szkoły. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
+**1961** — Wieś przechodzi do Debrzna. [45](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
 
-**1 III 1972** — Awarie prądu ma odtąd przyjmować posterunek w Czarnem. [96](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71514)
+**22 VII 1969** — Planowane otwarcie nowego pawilonu szkoły. [46](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69625)
 
 **1984** — Nowa droga do ośrodka zdrowia w Cierzniach. [48](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3339)
 
-**I 1986** — Sklep w Rozworach uznany za najczystszy wśród wsi gminy Debrzno. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3527)
-
-**12 I 2001** — Reporter w Rozworach. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
+**1998** — Zamknięto szkołę. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67568)
 
 **V 2004** — Burmistrz chce skreślić Rozdoły ze spisu miejscowości. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
 
 **VI 2004** — Do południa głosuje dziewięć osób. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
 **II 2005** — Mikołaj przyjeżdża do dzieci w lutym. [74](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81769)
-
-**VIII 2006** — Reporter rozmawia z listonoszem i sołtysem. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
 **koniec 2007** — Chłopcy z Rozworów trzeci w turnieju świetlic. [98](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
 
