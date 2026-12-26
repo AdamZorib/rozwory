@@ -188,17 +188,17 @@ Rozwory, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Cierznie](https:
 
 ### Dwa telefony
 
-W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [57](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) Katritzki przyszedł z Chojnic i kupił majątek od Hochbauma w czerwcu 1912 roku. Dał około 160 000 marek za 360 mórg, czyli ponad 90 hektarów. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) Dwa tygodnie wcześniej gazeta pisała, że Hochbaum sprzedał ziemię Garschkemu ze wsi. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) Dlaczego kupił ją ktoś inny, nie wiemy. W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [56](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [57](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) Katritzki przyszedł z Chojnic i kupił majątek od Hochbauma w czerwcu 1912 roku. Dał około 160 000 marek za 360 mórg, czyli ponad 90 hektarów. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) Dwa tygodnie wcześniej gazeta pisała, że Hochbaum sprzedał ziemię Garschkemu ze wsi. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) Dlaczego kupił ją ktoś inny, nie wiemy. W czerwcu 1914 roku majątek Katritzkiego miał już nowego właściciela. Kupił go za 170 000 marek Drews z Gniezna, który żył z kapitału. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5) W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [56](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ## 1918–1945 · Nad Debrzynką
 
 ### Osiemdziesięcioro dzieci
 
-W 1925 roku wieś miała 515 mieszkańców, najwięcej ze wszystkich spisów, które znamy. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Dwa lata później do szkoły chodziło 80 dzieci. Uczyło je dwóch nauczycieli. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W 1928 roku gospodarz Johannes Drews kandydował do niemieckiego parlamentu. Był drugi na liście swojej partii. [39](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=207) Posłem nie został. W spisie wybranych jego nazwiska nie ma. [71](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=311)
+W 1925 roku wieś miała 515 mieszkańców, najwięcej ze wszystkich spisów, które znamy. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) Dwa lata później do szkoły chodziło 80 dzieci. Uczyło je dwóch nauczycieli. [38](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n83/mode/1up) W 1928 roku gospodarz Johannes Drews kandydował do niemieckiego parlamentu. Był drugi na liście swojej partii. [39](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=207) Posłem nie został. W spisie wybranych jego nazwiska nie ma. [71](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=311) Czy był krewnym Drewsa, który w 1914 roku kupił tu majątek, nie wiemy.
 
 ![Skrzyżowanie i jezioro](assets/mapa1935.webp)
 
-Rosenfelde na mapie 1∶25 000. Na południu młyn nad rzeką. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Rosenfelde na mapie 1∶25 000. Na południu młyn nad rzeką. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Pomnik
 
@@ -328,6 +328,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1912** — Katritzki z Chojnic kupuje majątek. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1)
 
+**VI 1914** — Majątek Katritzkiego kupuje Drews z Gniezna. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5)
+
 **17 IX 1914** — August Linse na liście poległych. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774)
 
 **1925** — 515 mieszkańców, najwięcej w spisach. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
@@ -405,7 +407,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Friedrich Krause** — robotnik, zginął od pioruna w 1897 roku
 
-**Katritzki i Lambrecht** — właściciele majątków w 1914 roku
+**Katritzki i Lambrecht** — właściciele majątków, na liście telefonów z 1914 roku
+
+**Drews** — z Gniezna, kupił majątek w 1914 roku
 
 **August Linse i Richard Kopp** — żołnierze pierwszej wojny światowej
 
@@ -694,7 +698,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 30: linia obrony wzdłuż Dobrinki aż po Rosenfelde, luty 1945. — Tekst rozpoznany maszynowo · XII 2026
 
 59. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1:150 000 z pomiarów 1796–1802. Serwis Mapster. — Odczyt ze skanu · XII 2026
+   Mapa 1:150 000 z pomiarów 1796–1802. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
 60. [Topographische Karte 1:25 000, arkusz 2468 Peterswalde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) · MAPA  
    Obie wsie, cmentarze, wybudowania. Serwis Mapster. — Odczyt ze skanu · XII 2026
@@ -770,6 +774,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 84. [„Die Presse”, Toruń, nr 143, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) · DE  
    Wiadomość z 18 czerwca: majątek kupuje Katritzki — Odczyt ze skanu · XII 2026
+
+85. [„Die Presse”, Toruń, nr 138, 1914](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5) · DE  
+   Wiadomość z Gniezna z 14 czerwca: Drews kupuje majątek Katritzkiego — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
