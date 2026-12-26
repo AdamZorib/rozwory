@@ -72,10 +72,6 @@ Młyn miał dwóch panów. Stał na granicy, więc połowa zysku szła do zamku 
 
 W 1652 albo 1653 roku przyjechał ksiądz wizytator. Zobaczył kościół świętej Elżbiety pod słomą. Dach przeciekał. Pieniędzy kościoła pilnowali dwaj ludzie. Obaj nazywali się Hertmanus Golnik. Jeden był katolikiem, drugi ewangelikiem. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
-### Kiełbasa i chleb
-
-Na kolędę każdy gospodarz dawał księdzu kiełbasę i bochenek chleba. Na Wielkanoc grosz. Pod koniec XVII wieku co trzecią niedzielę było samo kazanie, po niemiecku, dla ewangelików. [3](http://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/752) Kościół stał jeszcze w 1766 roku. W 1858 roku już go nie było. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) [27](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386)
-
 ### Pięciu z dwudziestu
 
 Po wojnie ze Szwedami zostało tu pięciu [gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) i sześciu półgburków. Wcześniej gburów było dwudziestu. „Kowal bywał, teraz kuźnia pusto stoi”. Trzej biedniejsi mieszkańcy musieli chodzić z zamkowymi listami, tym razem pieszo. Mieszkał tu też zdun. Naprawiał piece na zamku i w folwarkach, więc nie płacił czynszu. Dwie karczmy sprzedawały pańskie piwo. [13](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
@@ -101,6 +97,10 @@ Miał trzy lata, żeby za własne pieniądze postawić dom, stajnię i stodoł�
 ![Trzy lata na dom, stajnię i stodołę](assets/kontrakt1713.webp)
 
 Umowa z Martinem Bättinem w druku z 1935 roku. [16](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+### Kiełbasa i chleb
+
+Na kolędę każdy gospodarz dawał księdzu kiełbasę i bochenek chleba. Na Wielkanoc grosz. Pod koniec XVII wieku co trzecią niedzielę było samo kazanie, po niemiecku, dla ewangelików. [3](http://dir.icm.edu.pl/pl/Slownik_geograficzny/Tom_IX/752) Kościół stał jeszcze w 1766 roku. W 1858 roku już go nie było. [18](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html) [27](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386)
 
 ## 1772–1871 · Żelazny krzyż i gęś
 
@@ -224,7 +224,7 @@ Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Wśród 
 
 ### Bóbr
 
-Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy młynie. [34](https://www.digitale-sammlungen.de/de/view/bsb12059098?page=379) W 1908 roku przelano stary dzwon z miejscowej kaplicy. Nowy ważył około stu kilogramów i dawał dźwięk F. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy młynie. [34](https://www.digitale-sammlungen.de/de/view/bsb12059098?page=379)
 
 ### Wspólna kasa
 
@@ -234,11 +234,19 @@ Rozwory, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Cierznie](https:
 
 W 1901 roku w sąsiednim [Prusinowie](https://adamzorib.github.io/prusinowo/#gorzelnia1901) powstała spółdzielnia gorzelniana. Robiła spirytus z kartofli swoich członków. W trzyosobowym zarządzie było dwóch właścicieli majątków z Rozworów, Ernst Hochbaum i Albert Kathke. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21) W lutym 1906 roku Kathke odszedł z zarządu. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4YLLA4KEGWSXC3WYH45PCZYUKHDJ35J6?issuepage=28)
 
+### Kto zatrzymuje wodę
+
+W marcu 1901 roku gazeta z Torunia wymieniła prośby, które przyszły do sejmu pruskiego w Berlinie. Jedną wysłał Neumann, właściciel młyna wodnego w Rozworach, po niemiecku „Rosenfelder Mühle”. Wyżej na tej samej rzece stał drugi młyn i jego właściciel spiętrzał wodę. Neumann chciał, żeby mu tego zabroniono. [121](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997) Kto to był i co odpowiedział sejm, nie wiemy.
+
 ### „W imię Boże!”
 
-Dzwon dla Rozworów odlano pod Berlinem, w Zehlendorfie. Było to w sobotę 19 września 1908 roku. Stary dzwon z tutejszej kaplicy, z 1776 roku, przetopiono. Tego samego wieczoru powstały dzwony dla dwóch wsi w Brandenburgii. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11)
+Dzwon dla Rozworów odlano pod Berlinem, w Zehlendorfie. Było to w sobotę 19 września 1908 roku. Stary dzwon z tutejszej kaplicy, z 1776 roku, przetopiono. Nowy ważył około stu kilogramów i dawał dźwięk F. Tego samego wieczoru powstały dzwony dla dwóch wsi w Brandenburgii. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11)
 
 Popatrzeć przyszło dużo ludzi, także uczniowie z Berlina. Właściciel odlewni niedawno zmarł. Dwadzieścia minut po siódmej jego młody syn Erich zdjął czapkę i powiedział: „W imię Boże!”. Potem przebił otwór w piecu i rozpalony metal popłynął do form. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11) Co się później stało z dzwonem, nie wiemy.
+
+### Dziesięć minut na odpowiedź
+
+Na początku grudnia 1910 roku w [Człuchowie](https://adamzorib.github.io/czluchow/#bauernbund1910) zwołał zebranie Bauernbund, związek chłopów. Przeciwników przyszło dużo więcej niż zwolenników. Każdy mógł mówić najwyżej dziesięć minut. Jednym z tych, którzy ostro sprzeciwili się mówcy, był Wittmann z Rozworów. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) Opisała to gazeta, która sama była przeciw temu związkowi.
 
 ### Za mały orzeł
 
@@ -285,6 +293,10 @@ W 1925 roku wieś miała 515 mieszkańców, najwięcej ze wszystkich spisów, 
 ![Skrzyżowanie i jezioro](assets/mapa1935.webp)
 
 Rosenfelde na mapie 1∶25 000. Na południu młyn nad rzeką. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Licytacja, której nie było
+
+28 lutego 1930 roku sąd w Debrznie miał zlicytować gospodarstwo z młynem w [Cierzniach](https://adamzorib.github.io/cierznie/#mlyn1929). Należało do niego też ponad sześć hektarów pastwiska i pola w Rozworach. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4F6EA6RYM22QS45TKAZVENKFJOBKBDKG?issuepage=10) 10 lutego licytację odwołano, bo wierzyciel wycofał wniosek. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10)
 
 ### Długi Liny Bredemeyer
 
@@ -442,7 +454,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 XI 1897** — Johann Born skazany w Chojnicach na sześć miesięcy. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
 
+**III 1901** — Młynarz Neumann skarży się w sejmie na sąsiada. [121](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997)
+
 **19 IX 1908** — Nowy dzwon powstaje w Zehlendorfie pod Berlinem. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11)
+
+**XII 1910** — Wittmann przemawia na zebraniu w Człuchowie. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9)
 
 **VI 1912** — Katritzki z Chojnic kupuje majątek. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1)
 
@@ -463,6 +479,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1925** — 515 mieszkańców, najwięcej w spisach. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
 **1928** — Johannes Drews na liście wyborczej. [39](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=207)
+
+**10 II 1930** — Sąd odwołuje licytację ziemi w Rozworach. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10)
 
 **30 XII 1931** — Sąd zatwierdza układ Liny Bredemeyer z wierzycielami. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZDOZCQWKPSQGMSMF7Z7F4BRN2QBQMVK?issuepage=16)
 
@@ -691,7 +709,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 222, „Roszenveldt”: kościół, 80 łanów, z tego 32 puste, trzy karczmy, młyn, dwaj zagrodnicy. — Odczyt ze skanu · XII 2026
 
 10. [Źródła dziejowe XXIII, Prusy Królewskie, czopowe z 1572 r.](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573) · ŁAC  
-   S. 242–243, „Rosenfelt villa parochialis”: płaci jedna karczma, sołtys przysięga, że druga nie szynkowała. — Tekst rozpoznany maszynowo · XII 2026
+   S. 242–243, „Rosenfelt villa parochialis”: płaci jedna karczma, sołtys przysięga, że pozostałe nie szynkowały. — Tekst rozpoznany maszynowo · XII 2026
 
 11. [P. Panske, Documenta Capitaneatus Slochoviensis, 1935, nr 26](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
    S. 35–36: Hans i Matthias Golnickowie dostają w Królewcu odpis przywileju Rosenfelde, 6 V 1588. — Odczyt ze skanu · XII 2026
@@ -1022,6 +1040,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 120. [Deutscher Reichsanzeiger, 12 XI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NS6B6LW7GAOVD6OYIJPKIO7XGDPQGOK?issuepage=27) · DE  
    S. 27, rejestr spółdzielni sądu w Debrznie, 6 XI 1900: sprawy rozwiązanej kasy zamykają Carl Wittmann z Rozworów i Louis Eichholz z Cierzni. — Odczyt ze skanu · XII 2026
+
+121. [Thorner Ostdeutsche Zeitung, nr 64, 16 III 1901](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72340997) · DE  
+   Wykaz próśb do sejmu pruskiego: Neumann, właściciel młyna wodnego Rosenfelder Mühle. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Deutsche Tageszeitung, 11 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CIMFJTDO4DUOGD7NOBU6JZ5EUHL7AOMB?issuepage=9) · DE  
+   S. 9: zebranie związku Bauernbund w Człuchowie. Wśród mówców Wittmann z Rosenfelde. Gazeta stała po stronie przeciwników związku. — Odczyt ze skanu · XII 2026
+
+123. [Berliner Börsen-Zeitung, 15 XI 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4F6EA6RYM22QS45TKAZVENKFJOBKBDKG?issuepage=10) · DE  
+   S. 10: licytacja gospodarstwa z młynem w Cierzniach i ziemi w Rozworach (6 ha 40 a, pastwisko i pole) wyznaczona na 28 II 1930. — Odczyt ze skanu · XII 2026
+
+124. [Berliner Börsen-Zeitung, 14 II 1930](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YQF4RQG4PKWKOVV3TN5CISHAVO6N6M7H?issuepage=10) · DE  
+   S. 10: sąd w Pr. Friedland 10 II 1930 odwołuje licytację. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
