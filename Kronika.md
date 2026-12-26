@@ -188,7 +188,7 @@ Rozwory, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Cierznie](https:
 
 ### Dwa telefony
 
-W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [57](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [56](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [57](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [55](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) Katritzki przyszedł z Chojnic i kupił majątek od Hochbauma w czerwcu 1912 roku. Dał około 160 000 marek za 360 mórg, czyli ponad 90 hektarów. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) Dwa tygodnie wcześniej gazeta pisała, że Hochbaum sprzedał ziemię Garschkemu ze wsi. [83](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) Dlaczego kupił ją ktoś inny, nie wiemy. W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [56](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [60](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ## 1918–1945 · Nad Debrzynką
 
@@ -244,7 +244,7 @@ W 2001 roku mieszkańcy byli najbardziej dumni ze świetlicy. „Można w nie
 
 ### Dziewięć głosów
 
-W czerwcu 2004 roku Polacy pierwszy raz wybierali posłów do Parlamentu Europejskiego. W Rozworach głosować mogło 498 osób, najpewniej także z sąsiednich wsi. Do południa przyszło dziewięć. W komisji siedziało ich jedenaście. Za ten dzień każdy dostał 140 złotych. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
+W czerwcu 2004 roku Polacy pierwszy raz wybierali posłów do Parlamentu Europejskiego. W Rozworach głosować mogło 498 osób, najpewniej także z sąsiednich wsi. Do południa przyszło dziewięć. W komisji siedziało jedenaście osób. Za ten dzień każdy dostał 140 złotych. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78236)
 
 ### Mikołaj w lutym
 
@@ -325,6 +325,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 V 1897** — Piorun zabija robotnika w sieni. [75](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
 
 **1908** — Przelano dzwon z kaplicy. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+
+**VI 1912** — Katritzki z Chojnic kupuje majątek. [84](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1)
 
 **17 IX 1914** — August Linse na liście poległych. [76](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_218_168774)
 
@@ -762,6 +764,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [„Der Gesellige”, Grudziądz, nr 271, 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 16 listopada: koniec wspólnej kasy — Odczyt ze skanu · XII 2026
+
+83. [„Die Presse”, Toruń, nr 132, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) · DE  
+   Wiadomość z 4 czerwca: pierwsza wersja sprzedaży — Odczyt ze skanu · XII 2026
+
+84. [„Die Presse”, Toruń, nr 143, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) · DE  
+   Wiadomość z 18 czerwca: majątek kupuje Katritzki — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
