@@ -226,9 +226,9 @@ Jesienią 1898 roku planowano małą kolej z Człuchowa do Jastrowia. Wśród 
 
 Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy młynie. [34](https://www.digitale-sammlungen.de/de/view/bsb12059098?page=379) W 1908 roku przelano stary dzwon z miejscowej kaplicy. Nowy ważył około stu kilogramów i dawał dźwięk F. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
-### Koniec wspólnej kasy
+### Wspólna kasa
 
-Rozwory, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
+Rozwory, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. Założono ją 14 listopada 1883 roku. Zastępcą przewodniczącego był Wittmann z Rozworów, właściciel majątku. W zarządzie zasiadał też gospodarz Volkmann, również stąd. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) W listopadzie 1900 roku członkowie postanowili kasę rozwiązać. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Jej sprawy mieli zamknąć Carl Wittmann z Rozworów i Louis Eichholz z Cierzni. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NS6B6LW7GAOVD6OYIJPKIO7XGDPQGOK?issuepage=27) Dlaczego, nie wiemy.
 
 ### Gorzelnia na spółkę
 
@@ -1016,6 +1016,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 118. [Deutsche Tageszeitung, 5 V 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPXLUNQZVUI27ZFBLHB6PA2UNOCASXPA?issuepage=4) · DE  
    S. 4: Lambrecht szuka ucznia. — Odczyt ze skanu · XII 2026
+
+119. [Deutscher Reichsanzeiger, 12 XII 1883](https://www.deutsche-digitale-bibliothek.de/newspaper/item/A6Y3PZUFUGLSGKW7H2YVPNQHVFV7MT5H?issuepage=14) · DE  
+   S. 14: wpis kasy pożyczkowej dla Prusinowa, Cierzni i Rozworów, założenie, zarząd, rachmistrz. — Odczyt ze skanu · XII 2026
+
+120. [Deutscher Reichsanzeiger, 12 XI 1900](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7NS6B6LW7GAOVD6OYIJPKIO7XGDPQGOK?issuepage=27) · DE  
+   S. 27, rejestr spółdzielni sądu w Debrznie, 6 XI 1900: sprawy rozwiązanej kasy zamykają Carl Wittmann z Rozworów i Louis Eichholz z Cierzni. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
