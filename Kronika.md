@@ -176,6 +176,16 @@ Wiosną 1888 roku na polach Rozworów, w dole na kartofle, znaleziono ciało w
 
 W 1891 roku towarzystwo rybackie opisało Glavensee, najpewniej to samo jezioro, które wieś dostała od Krzyżaków. Miało sześć hektarów i sześć metrów głębokości. Część należała do dóbr Dobrin, a część do trzech gospodarzy z Rozworów. Kiedyś liczyła się trawa dla koni. Teraz zapisano osiem gatunków ryb, do tego raki i nieliczne węgorze. [80](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n133)
 
+### Dom z bali na sprzedaż
+
+W marcu 1891 roku Daniel Bettin sprzedawał przez berlińską gazetę swoją zagrodę w Rozworach. Sam mieszkał w Łąkiem koło Lipki, w powiecie złotowskim. Dom był z grubych bali, miał cztery izby, komory i dach kryty dachówką. Obok stały stodoła i murowana obora. Do tego było około ośmiu mórg ogrodu i torfowiska. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6YG2MSAHBI6P7B33VKBX2SDJTECJACX?issuepage=8)
+
+![Dom z bali za 1800 talarów](assets/u_dom1891.webp)
+
+Daniel Bettin sprzedaje zagrodę w Rozworach. Berliner Morgen-Zeitung, 3 marca 1891 roku. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6YG2MSAHBI6P7B33VKBX2SDJTECJACX?issuepage=8)
+
+Bettin chciał 1800 talarów. Połowę można było zapłacić później. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6YG2MSAHBI6P7B33VKBX2SDJTECJACX?issuepage=8) Od kilkunastu lat płacono już w markach, ale on liczył po staremu. Talar to były trzy marki, więc całość kosztowała 5400 marek. Czy znalazł kupca, nie wiemy.
+
 ### Naczelnik Wittmann
 
 W październiku 1893 roku naczelnik gminy Wittmann z Rozworów został urzędnikiem stanu cywilnego. Jego okręg nazywał się Peterswalde, czyli [Cierznie](https://adamzorib.github.io/cierznie/). [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n4) Tacy urzędnicy spisywali urodzenia, śluby i zgony. W grudniu 1900 roku Wittmanna, właściciela majątku z Rozworów, wybrano do sejmiku powiatowego. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4) To najpewniej ten sam człowiek. Czy był krewnym rozjemcy, nie wiemy.
@@ -220,6 +230,10 @@ Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy mły
 
 Rozwory, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
 
+### Gorzelnia na spółkę
+
+W 1901 roku w sąsiednim [Prusinowie](https://adamzorib.github.io/prusinowo/#gorzelnia1901) powstała spółdzielnia gorzelniana. Robiła spirytus z kartofli swoich członków. W trzyosobowym zarządzie było dwóch właścicieli majątków z Rozworów, Ernst Hochbaum i Albert Kathke. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21) W lutym 1906 roku Kathke odszedł z zarządu. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4YLLA4KEGWSXC3WYH45PCZYUKHDJ35J6?issuepage=28)
+
 ### „W imię Boże!”
 
 Dzwon dla Rozworów odlano pod Berlinem, w Zehlendorfie. Było to w sobotę 19 września 1908 roku. Stary dzwon z tutejszej kaplicy, z 1776 roku, przetopiono. Tego samego wieczoru powstały dzwony dla dwóch wsi w Brandenburgii. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11)
@@ -245,6 +259,8 @@ W lutym 1914 roku dwór w Rozworach ogłosił w berlińskiej gazecie, że wy
 ![Świeże jajka](assets/u_jajka1916.webp)
 
 Dwór w Rozworach wysyła jajka po 12 marek za kopę, czyli za sześćdziesiąt sztuk. Rosenfelde to Rozwory. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANNARRCVNF4Z2OLDDMVUQGOBSZ6PZ2BC?issuepage=4)
+
+W wojnę brakowało też nawozów. W marcu 1917 roku Lambrecht, właściciel majątku w Rozworach, zaproponował przez gazetę zamianę. Dawał siedem cetnarów nasion czerwonej koniczyny, a chciał pięćdziesiąt cetnarów siarczanu amonu, czyli nawozu. Obie rzeczy miały być liczone po najwyższej dozwolonej cenie. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDMFNDT5VO7FJKB25VA4EXX7U6UCKU7H?issuepage=8) W maju 1920 roku szukał ucznia. Nie chciał od niego pieniędzy, ale uczeń „musi wykonywać każdą pracę”. Pościel miał przywieźć własną. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPXLUNQZVUI27ZFBLHB6PA2UNOCASXPA?issuepage=4)
 
 ### Listy strat
 
@@ -412,6 +428,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1888** — Na polach Rozworów znaleziono ciało wdowy Gohr. [32](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS020631_72205157)
 
+**III 1891** — Daniel Bettin sprzedaje dom z bali. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6YG2MSAHBI6P7B33VKBX2SDJTECJACX?issuepage=8)
+
 **X 1893** — Naczelnik Wittmann zostaje urzędnikiem stanu cywilnego. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n4)
 
 **1896** — Skorupa z Rozworów trafia do muzeum w Gdańsku. [69](https://polona.pl/preview/6556da02-20e6-4591-9843-4cce0e7e1298)
@@ -439,6 +457,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1914–1919** — Listy strat z wojny. Przy 18 nazwiskach słowo „nie żyje”. [95](https://doi.org/10.5281/zenodo.18330751)
 
 **I 1915** — Nauczyciel Eugen Zimmermann na liście poległych. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1915_024_168897/page/n2)
+
+**III 1917** — Lambrecht chce zamienić nasiona koniczyny na nawóz. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDMFNDT5VO7FJKB25VA4EXX7U6UCKU7H?issuepage=8)
 
 **1925** — 515 mieszkańców, najwięcej w spisach. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
@@ -981,6 +1001,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 113. [Amtsblatt der Regierung zu Marienwerder nr 11, 15 III 1848, s. 54](https://archive.org/details/pbc.gda.pl.Nr_011_74958/page/n7) · DE  
    ta sama lista, ostatni wiersz: gmina Rozwory, jeden budynek, 25 talarów — Odczyt ze skanu · XII 2026
+
+114. [Berliner Morgen-Zeitung, 3 III 1891](https://www.deutsche-digitale-bibliothek.de/newspaper/item/J6YG2MSAHBI6P7B33VKBX2SDJTECJACX?issuepage=8) · DE  
+   S. 8: Daniel Bettin sprzedaje dom z bali w Rosenfelde. — Odczyt ze skanu · XII 2026
+
+115. [Deutscher Reichsanzeiger, 26 VI 1901](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YEPSDDQSYWRAEHRXT7XIHDCKNABNVCZY?issuepage=21) · DE  
+   S. 21: zarząd spółdzielczej gorzelni w Prützenwalde. — Odczyt ze skanu · XII 2026
+
+116. [Deutscher Reichsanzeiger, 27 II 1906](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4YLLA4KEGWSXC3WYH45PCZYUKHDJ35J6?issuepage=28) · DE  
+   S. 28: Albert Kathke odchodzi z zarządu gorzelni. — Odczyt ze skanu · XII 2026
+
+117. [Deutsche Tageszeitung, 27 III 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EDMFNDT5VO7FJKB25VA4EXX7U6UCKU7H?issuepage=8) · DE  
+   S. 8: Lambrecht zamienia nasiona koniczyny na nawóz. — Odczyt ze skanu · XII 2026
+
+118. [Deutsche Tageszeitung, 5 V 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HPXLUNQZVUI27ZFBLHB6PA2UNOCASXPA?issuepage=4) · DE  
+   S. 4: Lambrecht szuka ucznia. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
