@@ -170,6 +170,12 @@ W 1891 roku towarzystwo rybackie opisało Glavensee, najpewniej to samo jezior
 
 W październiku 1893 roku naczelnik gminy Wittmann z Rozworów został urzędnikiem stanu cywilnego. Jego okręg nazywał się Peterswalde, czyli [Cierznie](https://adamzorib.github.io/cierznie/). [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_248_246322/page/n4) Tacy urzędnicy spisywali urodzenia, śluby i zgony. W grudniu 1900 roku Wittmanna, właściciela majątku z Rozworów, wybrano do sejmiku powiatowego. [89](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_294_260985/page/n4) To najpewniej ten sam człowiek. Czy był krewnym rozjemcy, nie wiemy.
 
+### Fałszywa odezwa
+
+W 1896 roku po wschodnich przedmieściach Lipska chodził człowiek z odezwą. Prosił o datki dla ofiar pożarów i powodzi w powiecie człuchowskim. Pod odezwą były podpis i pieczątka naczelnika okręgu z Rozworów. Pieniądze dało dużo ludzi. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXWMTN4WZR4LC5NWBLDZOOJBSWJ6GRVR?issuepage=5)
+
+W listopadzie policjant zatrzymał go, kiedy nocował pod gołym niebem. Był to von Kalkstein, znany oszust, który siedział już w ciężkim więzieniu. Gazeta napisała, że odezwę sfałszowano. Oszukani mieli zgłosić się na policję. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXWMTN4WZR4LC5NWBLDZOOJBSWJ6GRVR?issuepage=5) Skąd znał Rozwory, gazeta nie pisze.
+
 ### Piorun
 
 11 maja 1897 roku o czwartej po południu robotnik Friedrich Krause chciał wejść z sieni do izby. W tej chwili trafił go piorun, w lewą stronę piersi. Rodzina znalazła go w sieni. Już nie żył. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
@@ -204,6 +210,12 @@ Około 1900 roku przyrodnicy opisali kości bobra znalezione w rzece przy mły
 
 Rozwory, [Prusinowo](https://adamzorib.github.io/prusinowo/) i [Cierznie](https://adamzorib.github.io/cierznie/) miały wspólną kasę pożyczkową. W listopadzie 1900 roku jej członkowie postanowili ją rozwiązać. [84](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_271_260963/page/n1) Kiedy powstała i dlaczego ją zamknięto, nie wiemy.
 
+### „W imię Boże!”
+
+Dzwon dla Rozworów odlano pod Berlinem, w Zehlendorfie. Było to w sobotę 19 września 1908 roku. Stary dzwon z tutejszej kaplicy, z 1776 roku, przetopiono. Tego samego wieczoru powstały dzwony dla dwóch wsi w Brandenburgii. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11)
+
+Popatrzeć przyszło dużo ludzi, także uczniowie z Berlina. Właściciel odlewni niedawno zmarł. Dwadzieścia minut po siódmej jego młody syn Erich zdjął czapkę i powiedział: „W imię Boże!”. Potem przebił otwór w piecu i rozpalony metal popłynął do form. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11) Co się później stało z dzwonem, nie wiemy.
+
 ### Za mały orzeł
 
 We wrześniu 1912 roku P., właściciel majątku w Rozworach, zastrzelił dużego ptaka. Gazeta nazwała go orłem przednim i „rzadką zdobyczą”. Rozpiętość skrzydeł wynosiła półtora metra. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_221_166719/page/n5) Orzeł przedni ma ich zwykle około dwóch. [93](https://pl.wikipedia.org/wiki/Orze%C5%82_przedni) Może więc był to inny ptak albo źle go zmierzono.
@@ -215,6 +227,14 @@ Po polsku: rzadka zdobycz myśliwska. „Steinadler” to orzeł przedni. [92](h
 ### Dwa telefony
 
 W 1882 roku gospodarz Neubauer co miesiąc dawał 50 fenigów na biednych uczniów w Debrznie. [59](https://archive.org/details/kpbc.umk.pl.1756_Preusich_Friedland_VIII_programm_des_1882001_242929) W 1914 roku telefon mieli we wsi dwaj właściciele majątków, Katritzki i Lambrecht. [57](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) Katritzki przyszedł z Chojnic i kupił majątek od Hochbauma w czerwcu 1912 roku. Dał około 160 000 marek za 360 mórg, czyli ponad 90 hektarów. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1) Dwa tygodnie wcześniej gazeta pisała, że Hochbaum sprzedał ziemię Garschkemu ze wsi. [85](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_132_166617/page/n5) Dlaczego kupił ją ktoś inny, nie wiemy. W czerwcu 1914 roku majątek Katritzkiego miał już nowego właściciela. Kupił go za 170 000 marek Drews z Gniezna, który żył z kapitału. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5) W internecie krążą dwie pocztówki z napisem „Pozdrowienia z Rosenfelde”. Na jednej są pałac i kościół ewangelicki. [58](http://wolneforumgdansk.pl/viewtopic.php?t=2565) Ostrożnie z nimi. Wsi o tej nazwie było dużo, a na mapie z 1935 roku nie ma tu ani pałacu, ani kościoła. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Jajka z Rozworów
+
+W lutym 1914 roku dwór w Rozworach ogłosił w berlińskiej gazecie, że wysyła świeże jajka. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NPMRKG6T4K2W6KAFZYK2ASJGCGPMFSXX?issuepage=12) W marcu 1916 roku, w środku wojny, kopa kosztowała u niego 12 marek. Kopa to sześćdziesiąt sztuk, więc jedno jajko wychodziło po 20 fenigów. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANNARRCVNF4Z2OLDDMVUQGOBSZ6PZ2BC?issuepage=4) W grudniu dwór sprzedawał też bite kaczki, funt za 4 marki albo 4,50. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HD5OSRFMXHC6L35WVEOKO2REY6NPNNND?issuepage=4)
+
+![Świeże jajka](assets/u_jajka1916.webp)
+
+Dwór w Rozworach wysyła jajka po 12 marek za kopę, czyli za sześćdziesiąt sztuk. Rosenfelde to Rozwory. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANNARRCVNF4Z2OLDDMVUQGOBSZ6PZ2BC?issuepage=4)
 
 ### Listy strat
 
@@ -239,6 +259,10 @@ W 1925 roku wieś miała 515 mieszkańców, najwięcej ze wszystkich spisów, 
 ![Skrzyżowanie i jezioro](assets/mapa1935.webp)
 
 Rosenfelde na mapie 1∶25 000. Na południu młyn nad rzeką. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Długi Liny Bredemeyer
+
+Pod koniec 1931 roku Lina Bredemeyer, żona karczmarza z Rozworów, miała długi. Sama poprosiła sąd w Debrznie o układ z wierzycielami. Sąd wyznaczył doradcę podatkowego z Piły, a wierzyciele mieli przyjść na rozprawę 30 grudnia o dziesiątej rano. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLZMN6CPI44DSKHPRAUAHNMDMQWUKHXF?issuepage=17) Tego dnia układ zatwierdzono i do bankructwa nie doszło. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZDOZCQWKPSQGMSMF7Z7F4BRN2QBQMVK?issuepage=16) Ile była winna i na co się zgodzono, gazeta nie podaje.
 
 ### Pomnik
 
@@ -376,17 +400,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1896** — Skorupa z Rozworów trafia do muzeum w Gdańsku. [69](https://polona.pl/preview/6556da02-20e6-4591-9843-4cce0e7e1298)
 
+**XI 1896** — Policja w Lipsku zatrzymuje oszusta z fałszywą odezwą. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXWMTN4WZR4LC5NWBLDZOOJBSWJ6GRVR?issuepage=5)
+
 **11 V 1897** — Piorun zabija robotnika w sieni. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.114.13640833/page/n5)
 
 **28 IX 1897** — Czworo dzieci robotnika Sporsa wychodzi z domu. [90](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_238_264762/page/n4)
 
 **12 XI 1897** — Johann Born skazany w Chojnicach na sześć miesięcy. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_268_264809/page/n1)
 
-**1908** — Przelano dzwon z kaplicy. [1](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
+**19 IX 1908** — Nowy dzwon powstaje w Zehlendorfie pod Berlinem. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11)
 
 **VI 1912** — Katritzki z Chojnic kupuje majątek. [86](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_143_166628/page/n1)
 
 **IX 1912** — Właściciel majątku strzela do orła. [92](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_221_166719/page/n5)
+
+**II 1914** — Dwór ogłasza w Berlinie sprzedaż świeżych jajek. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NPMRKG6T4K2W6KAFZYK2ASJGCGPMFSXX?issuepage=12)
 
 **VI 1914** — Majątek Katritzkiego kupuje Drews z Gniezna. [87](https://archive.org/details/kpbc.umk.pl.KM_01427_1914_138_168687/page/n5)
 
@@ -399,6 +427,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1925** — 515 mieszkańców, najwięcej w spisach. [37](https://poewangelicku.pl/przewodnik/dziedzictwo/rozwory-cmentarz.html)
 
 **1928** — Johannes Drews na liście wyborczej. [39](https://www.digitale-sammlungen.de/de/view/bsb00000004?page=207)
+
+**30 XII 1931** — Sąd zatwierdza układ Liny Bredemeyer z wierzycielami. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZDOZCQWKPSQGMSMF7Z7F4BRN2QBQMVK?issuepage=16)
 
 **24 II 1945** — Wieś zajmują wojska radzieckie. [41](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -894,6 +924,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Rozwory, Wikipedia (wersja polska), za „Dziennikiem Bałtyckim” z 16 VII 2012](https://pl.wikipedia.org/wiki/Rozwory_(wojew%C3%B3dztwo_pomorskie)) · PL  
    Na placu zabaw odkopano tablicę z nazwiskami piętnastu żołnierzy. Samego artykułu nie widzieliśmy. — Sprawdzono ze źródłem · XII 2026
+
+101. [„Leipziger Tageblatt”, 11 XI 1896](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HXWMTN4WZR4LC5NWBLDZOOJBSWJ6GRVR?issuepage=5) · DE  
+   S. 5: zatrzymanie oszusta z fałszywą odezwą — Odczyt ze skanu · XII 2026
+
+102. [„Der Reichsbote”, 23 IX 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/MUHRB2DJP3RTI4LMYUYS5HEUZ5FXXGKO?issuepage=11) · DE  
+   S. 11: relacja z odlewania trzech dzwonów w Zehlendorfie — Odczyt ze skanu · XII 2026
+
+103. [„Deutsche Zeitung”, 15 II 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NPMRKG6T4K2W6KAFZYK2ASJGCGPMFSXX?issuepage=12) · DE  
+   S. 12: ogłoszenie dworu: świeże jajka — Odczyt ze skanu · XII 2026
+
+104. [„Berliner Neueste Nachrichten”, 25 III 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ANNARRCVNF4Z2OLDDMVUQGOBSZ6PZ2BC?issuepage=4) · DE  
+   S. 4: ogłoszenie dworu: jajka po 12 marek za kopę — Odczyt ze skanu · XII 2026
+
+105. [„Berliner Neueste Nachrichten”, 13 XII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HD5OSRFMXHC6L35WVEOKO2REY6NPNNND?issuepage=4) · DE  
+   S. 4: ogłoszenie dworu: bite kaczki — Odczyt ze skanu · XII 2026
+
+106. [„Deutscher Reichsanzeiger”, 1 XII 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/HLZMN6CPI44DSKHPRAUAHNMDMQWUKHXF?issuepage=17) · DE  
+   S. 17: postępowanie układowe Liny Bredemeyer — Odczyt ze skanu · XII 2026
+
+107. [„Deutscher Reichsanzeiger”, 26 I 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GZDOZCQWKPSQGMSMF7Z7F4BRN2QBQMVK?issuepage=16) · DE  
+   S. 16: układ zatwierdzony 30 grudnia 1931 roku — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
