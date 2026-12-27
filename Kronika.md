@@ -34,7 +34,7 @@ W odpisie stoi rok 1336. To pomyłka. Dokument wspomina wielkiego mistrza, któ
 
 ### Tylen i listy
 
-8 grudnia 1365 roku wielki mistrz Winrich von Kniprode dał cztery łany w Rozworach człowiekowi, który miał na imię najpewniej Tyle. W dokumencie stoi „Tylen”, bo tak odmieniano to imię po niemiecku. Miał mieć konia i być gotowy. Przeprowadzał ludzi przez puszczę w stronę Marchii, dzisiejszej Brandenburgii. Jeździł w poselstwie. Woził listy. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+8 grudnia 1365 roku wielki mistrz Winrich von Kniprode dał cztery łany w Rozworach człowiekowi, który miał na imię najpewniej Tyle. W dokumencie stoi „Tylen”, bo tak odmieniano to imię po niemiecku. Miał służyć z jednym koniem przy obronie kraju i w pościgach na alarm. Przeprowadzał ludzi przez puszczę w stronę Marchii, dzisiejszej Brandenburgii. Jeździł w poselstwie. Woził listy. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 [Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-84)
 
@@ -46,7 +46,7 @@ Przywilej wielkiego mistrza dla Tylena w druku z 1921 roku. [5](https://polon
 
 ### Osiem łanów za dużo
 
-Najpewniej między 1380 a 1382 rokiem zmierzono pola na nowo. Wyszło osiem łanów więcej, niż zapisano. Komtur Konrad von Wallenrode zostawił je ludziom, „aby tym łatwiej płacili czynsz”. Mieli za nie dawać prawie pięć marek rocznie. Obiecał też, że jeśli następny pomiar znów pokaże więcej, ta ziemia także będzie ich. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Najpewniej między 1380 a 1382 rokiem zmierzono pola na nowo. Wyszło osiem łanów więcej, niż zapisano. Komtur Konrad von Wallenrode zostawił je ludziom, „aby tym łatwiej płacili czynsz”. Mieli za nie dawać prawie pięć marek rocznie. Obiecał też, że jeśli następny pomiar znów pokaże więcej, ta ziemia także będzie ich. Gdyby wyszło mniej, nikt nie musiał im dokładać. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 [Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-140)
 
@@ -456,7 +456,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **ok. 1346** — Przywilej sołtysa Mateusza. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**8 XII 1365** — Tylen dostaje cztery łany za wożenie listów. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**8 XII 1365** — Tylen dostaje cztery łany za służbę z koniem i wożenie listów. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **25 I 1366** — Komtur odnawia przywilej wsi. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
