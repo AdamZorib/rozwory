@@ -358,7 +358,7 @@ W lutym 1945 roku rzeka była linią obrony. Od Lędyczka aż po Rozwory pilno
 
 ### Zza Bugu
 
-We wrześniu 1947 roku w Rozworach mieszkało 46 rodzin polskich i 8 ukraińskich. [42](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Wielu osadników przyjechało zza Bugu. [43](https://doi.org/10.18778/1506-6541.13.14)
+We wrześniu 1947 roku w Rozworach mieszkało 46 rodzin polskich i 8 ukraińskich. Ukraińców przesiedlono przymusowo w akcji „Wisła”. Pierwszej zimy brakowało im jedzenia, więc pracowali u polskich osadników. Bywało, że za cały dzień dostawali w Rozworach kilogram mąki i paczkę zapałek. [42](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Wielu osadników przyjechało zza Bugu. [43](https://doi.org/10.18778/1506-6541.13.14)
 
 W 1954 roku Rozwory znalazły się w gromadzie [Cierznie](https://adamzorib.github.io/cierznie/), razem z [Prusinowem](https://adamzorib.github.io/prusinowo/). [44](https://polona.pl/preview/5911c7bd-14c2-4dbe-a171-2c9b9928b754) W 1961 roku gromadę zniesiono i obie wsie trafiły do [Debrzna](https://adamzorib.github.io/debrzno/). [45](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc)
 
@@ -398,7 +398,7 @@ W 2001 roku mieszkańcy byli najbardziej dumni ze świetlicy. „Można w nie
 
 Między Debrznem a Rozworami leżały Rozdoły. Opustoszały na początku lat dziewięćdziesiątych, kiedy zlikwidowano pobliski PGR. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) W styczniu 2001 roku był tam zameldowany już tylko jeden mieszkaniec. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67569) Trzy lata później po wsi została już tylko „sterta gruzu i pozostałości po fundamentach”. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232)
 
-Burmistrz Debrzna Mirosław Burak chciał skreślić Rozdoły ze spisu miejscowości. „Nie wierzę, aby ktokolwiek chciał tu jeszcze zamieszkać”, powiedział. Wójt gminy Rzeczenica, Lech Jabłoński, był innego zdania. „Miejscowość i jej nazwa nie dotyczy ludzi, ale pewnego terenu”, mówił. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) U niego kiedyś skreślono Rzewnicę i był z tym kłopot. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) Opowiada o nim [kronika Rzeczenicy](https://adamzorib.github.io/rzeczenica/). Nazwa Rozdoły nie zniknęła od razu. W czerwcu 2010 roku gazeta wymieniła niezamieszkałe Rozdoły wśród jedenastu miejscowości sołectwa Grzymisław. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
+Burmistrz Debrzna Mirosław Burak chciał skreślić Rozdoły ze spisu miejscowości. „Nie wierzę, aby ktokolwiek chciał tu jeszcze zamieszkać”, powiedział. Wójt gminy [Rzeczenica](https://adamzorib.github.io/rzeczenica/), Lech Jabłoński, był innego zdania. „Miejscowość i jej nazwa nie dotyczy ludzi, ale pewnego terenu”, mówił. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) U niego kiedyś skreślono Rzewnicę i był z tym kłopot. [132](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78232) Opowiada o nim [kronika Gwieździna](https://adamzorib.github.io/gwiezdzin/#rzewnica). Nazwa Rozdoły nie zniknęła od razu. W czerwcu 2010 roku gazeta wymieniła niezamieszkałe Rozdoły wśród jedenastu miejscowości sołectwa Grzymisław. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82630)
 
 ### Dziewięć głosów
 
