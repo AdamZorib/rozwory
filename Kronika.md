@@ -20,6 +20,8 @@ Ludzie mieszkali tu więc pewnie na długo przed pierwszym dokumentem wsi. Gdzie
 
 Najstarszy dokument wsi zaczyna się jak kazanie. „Pokolenie przychodzi i pokolenie odchodzi, a wszystko pod niebem z obrotem planet marnieje”. Dlatego, tłumaczy pisarz, trzeba rzeczy ważne spisać i przyłożyć pieczęć. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument z 1346 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-18) · [Cały dokument z 1366 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-86)
+
 [Komtur](https://adamzorib.github.io/czarne/slownik.html#komtur) Jan z [Barkowa](https://adamzorib.github.io/barkowo/) dał sołtysowi Mateuszowi 74 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Wieś dostała też jezioro Glouen. Nie dla ryb. „Na trawę dla koni”. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Na mapie z 1935 roku pod wsią leży Glavensee. [62](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) To najpewniej to samo jezioro.
 
 Gospodarze oddawali z łanu sześć korców żyta, cztery jęczmienia, cztery owsa i dwie kury. Przez trzy dni w roku pracowali przy sianie. Karczmarze dawali pieniądze i dwie gęsi. Jedna z nich była dla sołtysa. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -28,11 +30,13 @@ Gospodarze oddawali z łanu sześć korców żyta, cztery jęczmienia, cztery o
 
 Początek przywileju po łacinie. Wydawca postawił przy dacie znak zapytania. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W odpisie stoi rok 1336. To pomyłka. Dokument wspomina wielkiego mistrza, który rządził dopiero od końca 1345 roku. Wydawca uznał, że wieś dostała przywilej najwcześniej w 1346 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 25 stycznia 1366 roku komtur Henryk de Thaba odnowił go. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W odpisie stoi rok 1336. To pomyłka. Dokument wspomina wielkiego mistrza, który rządził dopiero od końca 1345 roku. Wydawca uznał, że najbliższy prawdy jest rok 1346. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 25 stycznia 1366 roku komtur Henryk de Thaba odnowił ten przywilej. Dokument dalej nazywa Mateusza sołtysem. Wśród świadków był burmistrz Chojnic Ludeko, najpewniej piekarz. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Tylen i listy
 
-8 grudnia 1365 roku wielki mistrz Winrich von Kniprode dał człowiekowi o imieniu Tylen cztery łany w Rozworach. Tylen miał mieć konia i być gotowy. Przeprowadzał ludzi przez puszczę w stronę Marchii, dzisiejszej Brandenburgii. Jeździł w poselstwie. Woził listy. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+8 grudnia 1365 roku wielki mistrz Winrich von Kniprode dał cztery łany w Rozworach człowiekowi, który miał na imię najpewniej Tyle. W dokumencie stoi „Tylen”, bo tak odmieniano to imię po niemiecku. Miał mieć konia i być gotowy. Przeprowadzał ludzi przez puszczę w stronę Marchii, dzisiejszej Brandenburgii. Jeździł w poselstwie. Woził listy. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-84)
 
 Czynsz płacił mały, „bo rola jest tam licha”. Korzec owsa z łanu, funt wosku i jeden fenig. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -42,7 +46,9 @@ Przywilej wielkiego mistrza dla Tylena w druku z 1921 roku. [5](https://polon
 
 ### Osiem łanów za dużo
 
-Między 1377 a 1382 rokiem zmierzono pola na nowo. Wyszło osiem łanów więcej, niż zapisano. Komtur Konrad von Wallenrode zostawił je ludziom, „aby tym łatwiej płacili czynsz”. Mieli za nie dawać prawie pięć marek rocznie. Obiecał też, że jeśli następny pomiar znów pokaże więcej, ta ziemia także będzie ich. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Najpewniej między 1380 a 1382 rokiem zmierzono pola na nowo. Wyszło osiem łanów więcej, niż zapisano. Komtur Konrad von Wallenrode zostawił je ludziom, „aby tym łatwiej płacili czynsz”. Mieli za nie dawać prawie pięć marek rocznie. Obiecał też, że jeśli następny pomiar znów pokaże więcej, ta ziemia także będzie ich. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-140)
 
 ### Porwane wozy
 
@@ -53,6 +59,10 @@ Około 1415 roku ludzie Grudzińskiego z Falmierowa napadli w Rozworach na ko
 Opis napadu na Rosenfelde w książce z 1867 roku, za krzyżackimi księgami szkód. [68](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=79)
 
 Wieś leżała wtedy w państwie krzyżackim, blisko granicy z Polską. Rabowano po obu stronach. Krzyżacy zapisywali straty w osobnych księgach i stąd znamy tę historię. [68](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=79) Dokładnej daty napadu nie znamy.
+
+Trzydzieści lat później wieś najpewniej ucierpiała od drugiego sąsiada. Około 1445 roku spisano szkody, które w okręgu człuchowskim zrobili Pomorzanie. Z miejscowości [katalog archiwum](https://adamzorib.github.io/czarne/listy-z-zamku.html#oba-27858) podaje tylko dwie, Rozwory i [Domisław](https://adamzorib.github.io/domislaw/). Wymienia też pomorskie rody: Glasenappów, Massowów i Boninów. Co się stało w Rozworach, z opisu nie wynika, a samo pismo jest mocno uszkodzone. [136](https://www.deutsche-digitale-bibliothek.de/item/ZC6E2TULSBH2VXX27H3XB3ECVDRJI32S)
+
+W 1451 roku komtur miał jeszcze sprawę o tutejsze bory i barcie, czyli drzewa z dzikimi pszczołami. Drugą stroną był syn sołtysa z [Cierzni](https://adamzorib.github.io/cierznie/). [135](https://www.deutsche-digitale-bibliothek.de/item/53YN63VJCYXEQWCTXUV4FPSN3EE22VDI)
 
 ## 1454–1772 · Katolik, ewangelik i dziurawy dach
 
@@ -450,9 +460,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 I 1366** — Komtur odnawia przywilej wsi. [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1377–1382** — Nowy pomiar i osiem łanów nadwyżki. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**1380–1382** — Nowy pomiar i osiem łanów nadwyżki. [7](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **ok. 1415** — Ludzie z Falmierowa porywają konie i wozy. [68](https://www.digitale-sammlungen.de/de/view/bsb10014136?page=79)
+
+**ok. 1445** — Rozwory w spisie szkód, które zrobili Pomorzanie. [136](https://www.deutsche-digitale-bibliothek.de/item/ZC6E2TULSBH2VXX27H3XB3ECVDRJI32S)
+
+**14 VII 1451** — Sprawa o tutejsze bory i barcie. [135](https://www.deutsche-digitale-bibliothek.de/item/53YN63VJCYXEQWCTXUV4FPSN3EE22VDI)
 
 **1572** — Sołtys przysięga, że dwie karczmy nie szynkowały. [10](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573)
 
@@ -1133,6 +1147,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 134. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 10 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82417) · PL  
    S. 6: chłopcy z ośrodka w Debrznie odnawiają mieszkanie w Rozworach. — Tekst rozpoznany maszynowo · XII 2026
 
+135. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 10817](https://www.deutsche-digitale-bibliothek.de/item/53YN63VJCYXEQWCTXUV4FPSN3EE22VDI) · DE  
+   List komtura z Człuchowa do wielkiego mistrza, 14 VII 1451. Sprawa z synem sołtysa z Peterswalde, mieszczaninem z Debrzna, o bory i barcie w „Preußenwalde” i „Rosenfeld”. — Opis w katalogu archiwum · XII 2026
+
+136. [Geheimes Staatsarchiv PK, XX. HA, OBA, Nr. 27858](https://www.deutsche-digitale-bibliothek.de/item/ZC6E2TULSBH2VXX27H3XB3ECVDRJI32S) · DE  
+   Pismo o szkodach, które Pomorzanie wyrządzili w okręgu człuchowskim, około 1445 r. Z miejscowości katalog podaje „Domslaw” i „Rosenfelde”. Mocno uszkodzone. — Opis w katalogu archiwum · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1346–1713 znamy z wydań drukowanych, nie z oryginałów. Imię Tylen jeden ze słowników czyta jako Eylen. Nie wiemy, czy wszyscy Golnikowie byli jedną rodziną. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Dokumenty z lat 1346–1713 znamy z wydań drukowanych, nie z oryginałów. Imię Tylen jeden ze słowników czyta jako Eylen. Nie wiemy, czy wszyscy Golnikowie byli jedną rodziną. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Rozworów, w: Ziemia Czarne, https://adamzorib.github.io/rozwory/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
